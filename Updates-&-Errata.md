@@ -1,6 +1,6 @@
 
 
-# Table of Contents
+**Table of Contents**
 * [Updates](#updates)
   * [Initial Release](#initial-release)
 * [Errata](#errata)
