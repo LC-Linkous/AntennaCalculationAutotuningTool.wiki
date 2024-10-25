@@ -6,7 +6,7 @@
 * [Errata](#errata)
 
 
-##Updates
+# Updates
 ---
 
 The following subsections are organized such that the updates are in chronological order from the first, initial public release of the code.
