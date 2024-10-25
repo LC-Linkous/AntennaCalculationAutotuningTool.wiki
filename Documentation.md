@@ -1,6 +1,5 @@
-# Documentation
 
-## Table of Contents
+# Table of Contents
 * [What is AntennaCAT?]()
 * [Electromagnetic Simulation Software Compatibility]()
   * [Licenses]()
@@ -20,58 +19,58 @@
 
 
 
-## What is AntennaCAT?
+# What is AntennaCAT?
 ---
 
 
 
-## Electromagnetic Simulation Software Compatibility 
+# Electromagnetic Simulation Software Compatibility 
 ---
 
 
 
-## Quick Start Guide
+# Quick Start Guide
 ---
 
 
 
 
 
-## Downloading and Running AntennaCAT
+# Downloading and Running AntennaCAT
 ---
 
 
 
-## Settings
+# Settings
 ---
 
 
 
-## Design
+# Design
 ---
 
-### Using the Calculator
+## Using the Calculator
 
 
-### Using a Replication Study
+## Using a Replication Study
 
 
-### Importing an Existing Script
+## Importing an Existing Script
 
 
-### Loading an Existing Project Path
+## Loading an Existing Project Path
 
 
 
-## Simulation
----
-
-
-## Batch Data Collection
+# Simulation
 ---
 
 
-## Optimization
+# Batch Data Collection
+---
+
+
+# Optimization
 ---
 
 
