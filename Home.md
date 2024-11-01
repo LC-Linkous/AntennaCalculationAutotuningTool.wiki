@@ -13,6 +13,7 @@ Welcome to the AntennaCAT wiki!
 
 **Table of Contents**
 * [What is AntennaCAT?]()
+* [Getting Started]()
 * [Where Can I Find More Information?]()
   * [Documentation]()
   * [Guides and Tutorials]()
@@ -28,10 +29,28 @@ Welcome to the AntennaCAT wiki!
 ---
 
 
+
+# Getting Started
+---
+
+## I'm a Professional at GitHub and Everything Python
+(same tutorial just further down the page)
+
+
+## I'm New at This or Need a Refresher
+
+
+
+
 # Where Can I Find More Information?
 ---
 
 ## Documentation
+
+
+
+
+
 
 ## Guides and Tutorials
 
@@ -40,6 +59,8 @@ Welcome to the AntennaCAT wiki!
 
 
 ## Video Tutorials and Examples
+
+
 
 
 # Publications and Related Projects
