@@ -4,10 +4,17 @@ Welcome to the AntennaCAT wiki!
 
 # What's New?
 --- 
+We're getting ready for the first code release! AntennaCAT V2024.0 will be posted to the main GitHub soon.
+
+Before that, however, we're releasing documentation on how to get started, set up, and use AntennaCAT
 
 
 
-
+---
+Current AntennaCAT Version: 2024.0
+<p>
+Latest Documentation Update:
+<p>
 --- 
 
 
