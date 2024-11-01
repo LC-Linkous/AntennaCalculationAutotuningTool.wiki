@@ -21,6 +21,7 @@ Latest Documentation Update:
 **Table of Contents**
 * [What is AntennaCAT?]()
 * [Getting Started]()
+* [Past Releases]()
 * [Where Can I Find More Information?]()
   * [Documentation]()
   * [Guides and Tutorials]()
@@ -34,6 +35,24 @@ Latest Documentation Update:
 
 # What is AntennaCAT?
 ---
+
+# Past Releases
+---
+AntennaCAT has appeared in several publications during its development, however it was not publicly available until V2024.0.
+Some features have been replaced, or removed, during the development process. The first table below summarizes the development of AntennaCAT as it was published in early literature. Table 2 summarizes the major updates (including the staggered release) as the code has become public.
+
+
+Table 1: A Summary of AntennaCAT Features from Early Publication
+| Year | Publication Reference |     Major Features        | 
+|------|-----------------------|---------------------------|
+|      |       |       | 
+
+
+Table 2: A Summary of Features from Major Code Releases
+| Version | Documentation Reference |     Major Features        | 
+|---------|-------------------------|---------------------------|
+|         |       |       | 
+
 
 
 
