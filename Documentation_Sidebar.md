@@ -1,1 +1,1 @@
-Documentation Sidebar test
+Documentation
