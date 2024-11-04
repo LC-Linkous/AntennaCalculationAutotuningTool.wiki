@@ -1,4 +1,4 @@
-Documentation
+# Documentation
 
 **Table of Contents**
 * [What is AntennaCAT?]()
