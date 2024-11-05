@@ -7,6 +7,7 @@ Navigation
 * [Getting Started]()
 * [Where Can I Find More Information]()
 * [Publications and Related Projects]()
+
 [Documentation](Documentation)
 * [Official Releases]()
 * [Quick Start Guide]()
@@ -15,6 +16,7 @@ Navigation
 * [Using AntennaCAT]()
 * [Replication Studies]()
 * [Optimizers]()
+
 [Guides-and-Tutorials](Guides-and-Tutorials)
 * [Release Version Notes]()
 * [Using GitHub]()
@@ -24,6 +26,7 @@ Navigation
 * [Setting the Settings]()
 * [Using the Optimizers]()
 * [Video Tutorials]()
+
 [Updates & Errata]()
 * [Updates]()
    * [Initial Release]()
