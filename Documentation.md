@@ -1,20 +1,22 @@
 # Documentation
 
 **Table of Contents**
-* [What is AntennaCAT?]()
+* [What is AntennaCAT?](#what-is-antennacat)
+* [Official Releases](#official-releases)
 * [Electromagnetic Simulation Software Compatibility]()
   * [Licenses]()
-* [Quick Start Guide]()
-* [Downloading and Running AntennaCAT]()
-* [Settings]()
+* [Quick Start Guide](#quick-start-guide)
+* [Downloading and Running AntennaCAT](#downloading-and-running-antennacat)
+* [Settings](#settings)
+* [Using AntennaCAT](#using-antennacat)
 * [Design]()
   * [Using the Calculator]()
   * [Using a Replication Study]()
   * [Importing an Existing Script]()
   * [Loading an Existing Project Path]()
-* [Simulation]()
-* [Batch Data Collection]()
-* [Optimization]()
+* [Using AntennaCAT]()
+* [Design and Replication Studies]()
+* [Optimizers]()
 
 
 
@@ -22,6 +24,10 @@
 
 # What is AntennaCAT?
 ---
+
+
+# Official Releases
+--- 
 
 
 
@@ -47,7 +53,14 @@
 
 
 
-# Design
+# Using AntennaCAT
+---
+
+
+
+
+
+# Design and Replication Studies
 ---
 
 ## Using the Calculator
@@ -63,15 +76,9 @@
 
 
 
-# Simulation
----
 
 
-# Batch Data Collection
----
-
-
-# Optimization
+# Optimizers
 ---
 
 
