@@ -1,6 +1,6 @@
 Navigation
 
-[Home](home)
+##[Home](home)
 * [What's New](#whats-new)
 * [What is AntennaCAT]()
 * [Past Releases](#past-releases)
@@ -8,7 +8,7 @@ Navigation
 * [Where Can I Find More Information]()
 * [Publications and Related Projects]()
 
-[Documentation](Documentation)
+##[Documentation](Documentation)
 * [Official Releases]()
 * [Quick Start Guide]()
 * [Downloading and Running AntennaCAT]()
