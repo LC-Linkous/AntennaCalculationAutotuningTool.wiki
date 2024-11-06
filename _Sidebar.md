@@ -1,12 +1,12 @@
 Navigation
 
-## [Home](home)
-* [What's New](#whats-new)
-* [What is AntennaCAT](#what-is-antennacat)
-* [Past Releases](#past-releases)
-* [Getting Started](#getting-started)
-* [Where Can I Find More Information](#where-can-i-find-more-information)
-* [Publications and Related Projects](#publications-and-related-projects)
+## [Home](Home)
+* [What's New](Home#whats-new)
+* [What is AntennaCAT](Home#what-is-antennacat)
+* [Past Releases](Home#past-releases)
+* [Getting Started](Home#getting-started)
+* [Where Can I Find More Information](Home#where-can-i-find-more-information)
+* [Publications and Related Projects](Home#publications-and-related-projects)
 
 ## [Documentation](Documentation)
 * [Official Releases](Documentation#official-releases)
@@ -29,10 +29,10 @@ Navigation
   * [Using the Optimizers](Guides-and-Tutorials#using-the-optimizers)
 * [Video Tutorials](Guides-and-Tutorials#video-tutorials)
 
-## [Updates & Errata]()
-* [Updates]()
-  * [Initial Release]()
-* [Errata]()
-* [Known Issues]()
+## [Updates & Errata](Updates-&-Errata)
+* [Updates](Updates-&-Errata#updates)
+  * [Initial Release](Updates-&-Errata#initial-release)
+* [Errata](Updates-&-Errata#errata)
+* [Known Issues](Updates-&-Errata#known-issues)
 
-## [FAQs]()
+## [FAQs](FAQs)
