@@ -167,6 +167,13 @@ This is the 2024 dissertation with documented work and current progress of Anten
 
 ## Supporting Repositories
 
+The stand-alone [CLI Antenna Calculator repository](https://github.com/Dollarhyde/AntennaCalculator) by [Dollarhyde](https://github.com/Dollarhyde).
+
+
+The [Objective Function Test Suite](https://github.com/LC-Linkous/objective_function_suite) is now public. A subset of these functions were used to collect data on optimizer performance. 
+
+
+**Stand-Alone Optimizers:**
 
 | Base Optimizer | Alternate Version | Quantum-Inspired Optimizer | Surrogate Model Version |
 | ------------- | ------------- | ------------- |------------- |
@@ -176,11 +183,6 @@ This is the 2024 dissertation with documented work and current progress of Anten
 | [sweep_python](https://github.com/LC-Linkous/sweep_python)  | *alternates in base repo | -  | - |
 | [bayesian optimization_python](https://github.com/LC-Linkous/bayesian_optimization_python)  | -| - | *interchangeable surrogate models <br> included in base repo |
 | [multi_glods_python](https://github.com/LC-Linkous/multi_glods_python)| - | - | |
-
-
-The [Objective Function Test Suite](https://github.com/LC-Linkous/objective_function_suite) is now public. A subset of these functions were used to collect data on optimizer performance. 
-
-The stand-alone [CLI Antenna Calculator repository](https://github.com/Dollarhyde/AntennaCalculator) by [Dollarhyde](https://github.com/Dollarhyde).
 
 
 
