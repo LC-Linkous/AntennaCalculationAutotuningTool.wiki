@@ -1,7 +1,7 @@
 Navigation
 
 ## [Home](Home)
-* [What's New](Home#whats-new)
+### [What's New](Home#whats-new)
 * [What is AntennaCAT](Home#what-is-antennacat)
 * [Past Releases](Home#past-releases)
 * [Getting Started](Home#getting-started)
