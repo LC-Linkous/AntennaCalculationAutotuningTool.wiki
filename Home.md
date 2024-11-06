@@ -1,4 +1,6 @@
 Welcome to the AntennaCAT wiki!
+<br>
+Current AntennaCAT Version: [2024.0](https://github.com/LC-Linkous/AntennaCalculationAutotuningTool)
 
 
 
@@ -8,29 +10,22 @@ We're getting ready for the first code release! AntennaCAT V2024.0 will be poste
 
 Before that, however, we're releasing documentation on how to get started, set up, and use AntennaCAT
 
-
-
----
-Current AntennaCAT Version: 2024.0
-<p>
-Latest Documentation Update:
-<p>
 --- 
 
 
 **Table of Contents**
-* [What is AntennaCAT?]()
-* [Getting Started]()
-* [Past Releases]()
-* [Where Can I Find More Information?]()
-  * [Documentation]()
-  * [Guides and Tutorials]()
-  * [Blog Pages]()
-  * [Video Tutorials and Examples]()
-* [Publications and Related Projects]()
-  * [Dissertation]()
-  * [Conference Papers]()
-  * [Supporting Repositories]()
+* [What is AntennaCAT?](#what-is-antennacat)
+* [Past Releases](#past-releases)
+* [Getting Started](#getting-started)
+* [Where Can I Find More Information?](#getting-started)
+  * [Documentation](#documentation)
+  * [Guides and Tutorials](#guides-and-tutorials)
+  * [Blog Pages](#blog-pages)
+  * [Video Tutorials and Examples](#video-tutorials-and-examples)
+* [Publications and Related Projects](#publications-and-related-projects)
+  * [Dissertation](#dissertation)
+  * [Other Publications](#other-publications)
+  * [Supporting Repositories](#supporting-repositories)
 
 
 # What is AntennaCAT?
@@ -64,8 +59,7 @@ Table 1: A Summary of AntennaCAT Features from Early Publication + Collaborative
 Table 2: A Summary of Features from Major Code Releases
 | Version | Documentation Reference |     Major Features        | 
 |---------|-------------------------|---------------------------|
-|         |       |       | 
-
+|  2024.0 | Features from 2022, 2023| <ul><li></li> </ul>       | 
 
 
 
