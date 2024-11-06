@@ -86,15 +86,15 @@ AntennaCAT is available as open-source software. In this case, that means:
 
 You can contribute by:
 * Reporting bugs in the 'issues' tab at the top of the page.
- * Before doing so, see if you are experiencing a known issue by checking the [Known Issues section](#Updates-&-Errata#known-issues) on the Updates & Errata page. We may have a fix in progress!
+ * Before doing so, see if you are experiencing a known issue by checking the [Known Issues section](Updates-&-Errata#known-issues) on the Updates & Errata page. We may have a fix in progress!
 * Eventually we will be accepting community bug fixes and contributions
 
 And with that, to get started ....
 
-If you're familiar with GitHub, Python, and have a favorite Python-supporting IDE, you can [download AntennaCAT from the main page](https://github.com/LC-Linkous/AntennaCalculationAutotuningTool) and use the README to get started. It is recommended to check out the [Documentation page](#Documentation#quick-start-guide) for suggested Python versions and virtual environment settings.
+If you're familiar with GitHub, Python, and have a favorite Python-supporting IDE, you can [download AntennaCAT from the main page](https://github.com/LC-Linkous/AntennaCalculationAutotuningTool) and use the README to get started. It is recommended to check out the [Documentation page](Documentation#quick-start-guide) for suggested Python versions and virtual environment settings.
 
 
-If you're new to GitHub, coding (or just Python), or you just need a refresher, start with the [Documentation page](#Documentation#quick-start-guide), and then check out some of the detailed tutorials linked there. General tutorials and documentation are also [linked below](#where-can-i-find-more-information).
+If you're new to GitHub, coding (or just Python), or you just need a refresher, start with the [Documentation page](Documentation#quick-start-guide), and then check out some of the detailed tutorials linked there. General tutorials and documentation are also [linked below](#where-can-i-find-more-information).
 
 
 
@@ -103,12 +103,12 @@ If you're new to GitHub, coding (or just Python), or you just need a refresher, 
 
 ## Documentation
 
-Full documentation starts on the [Documentation page](#Documentation). This is the primary page for any information, guides, tutorials, or other references for the AntennaCAT repository. 
+Full documentation starts on the [Documentation page](Documentation). This is the primary page for any information, guides, tutorials, or other references for the AntennaCAT repository. 
 
 
 ## Guides and Tutorials
 
-[Guides and Tutorials](#Guides-and-Tutorials) have their own page! While mentioned in the documentation, these pages are intended to be supplemental resources for users to explore and experiment with on their own.
+[Guides and Tutorials](Guides-and-Tutorials) have their own page! While mentioned in the documentation, these pages are intended to be supplemental resources for users to explore and experiment with on their own.
 
 
 ## Blog Pages
@@ -121,7 +121,7 @@ Check for the [#antennacat tag!](https://lc-linkous.github.io/tags/antennacat/)
 ## Video Tutorials and Examples
 Under construction!
 <p>
-Video tutorials and examples will be released after the first few code release updates. The primary documentation will always be the [Documentation page](#Documentation) of the Wiki, but some things are simply easier to explain visually.  
+Video tutorials and examples will be released after the first few code release updates. The primary documentation will always be the [Documentation page](Documentation) of the Wiki, but some things are simply easier to explain visually.  
 
 
 
