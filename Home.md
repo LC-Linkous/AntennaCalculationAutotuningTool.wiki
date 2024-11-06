@@ -1,3 +1,7 @@
+<p align="center">
+ <img src="https://github.com/LC-Linkous/AntennaCalculationAutotuningTool/blob/main/media/antennaCAT-icons/transparent-antennaCAT-logo.png" height="200" >
+</p>
+
 Welcome to the AntennaCAT wiki!
 <br>
 Current AntennaCAT Version: [2024.0](https://github.com/LC-Linkous/AntennaCalculationAutotuningTool)
@@ -32,12 +36,9 @@ Before that, however, we're releasing documentation on how to get started, set u
 ---
 
 
+The Antenna Calculation and Autotuning Tool (AntennaCAT) software suite is a comprehensive implementation of machine learning to automate, evaluate, and optimize the antenna design process using EM simulation software. It utilizes a combined antenna designer pre-loaded with replication studies and internal calculator to accelerate the CAD construction and EM simulation of several common topologies, while eliminating model disparity for automated data collection. In particular, this work includes the capability to create and export structured datasets from the aforementioned EM software for iterative improvement and includes an expandable selection of optimizers. AntennaCAT is designed with three things in mind: accessibility, adaptability, and experimentation. 
 
-
-
-
-
-
+This documentation includes the basics for downloading and getting started with AntennaCAT, using the advanced features, and how AntennaCAT works on the backend. It has been broken up into multiple Wiki pages, including guides and tutorials, videos, and a series of blog posts. Publication references, including the September 2024 dissertation on AntennaCAT are linked at the [bottom of this page](wiki#dissertation)
 
 
 
