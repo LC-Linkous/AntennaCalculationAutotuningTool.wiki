@@ -47,14 +47,7 @@ Table 1: A Summary of AntennaCAT Features from Early Publication + Collaborative
 |------|-----------------------|---------------------------|
 |  2022     |        | Early work. Ansys HFSS scripting for automating the parameter sweep of rectangular patch antennas in a Python UI | 
 |  Aug. 2022|  [[6]](https://github.com/Dollarhyde/AntennaCalculator/blob/main/Have%20a%20Software%20Defined%20Radio%20-%20Design%20and%20make%20your%20own%20antennas.pdf)  |  [Dollarhyde's AntennaCalculator](https://github.com/Dollarhyde/AntennaCalculator) presented at DEF CON 30 RF Village  |
-|  Jan. 2023    |  [[2]](https://ieeexplore.ieee.org/abstract/document/10043119) |  First public release: <br>
-* Ansys HFSS only automation, DIY integration
-* GUI interface 
-* Integrated Antenna Calculator. Expands AntennaCAT from just Rectangular Patch parameter sweep
-* Batch data collection, report generation
-* Loading in existing scripts, automated parameter detection
-* Early ML attempts: SVM, Rule-Engine on the 3 topologies 
-|
+|  Jan. 2023    |  [[2]](https://ieeexplore.ieee.org/abstract/document/10043119) |  First public release: <ul><li>Ansys HFSS only automation, DIY integration</li><li>GUI interface</li><li>Integrated Antenna Calculator. Expands AntennaCAT from just Rectangular Patch parameter sweep</li><li>Batch data collection, report generation</li><li>Loading in existing scripts, automated parameter detection</li><li>Early ML attempts: SVM, Rule-Engine on the 3 topologies </li>|
 |          |        |                                   |
 |          |        |                                   |
 |          |        |                                   |
