@@ -92,19 +92,23 @@ If you're new to GitHub, coding (or just Python), or you just need a refresher, 
 
 ## Documentation
 
-
-
-
+Full documentation starts on the [Documentation page](#Documentation). This is the primary page for any information, guides, tutorials, or other references for the AntennaCAT repository. 
 
 
 ## Guides and Tutorials
 
 
 ## Blog Pages
+As part of the documentation process, informal blog posts will be released on [LC-Linkous' project page](https://lc-linkous.github.io/). These include general use notes, small feature updates, and things not important enough to make it to the main documentation of the Wiki.
+
+Check for the [#antennacat tag!](https://lc-linkous.github.io/tags/antennacat/)
+
 
 
 ## Video Tutorials and Examples
-
+Under construction!
+<p>
+Video tutorials and examples will be released after the first few code release updates. The primary documentation will always be the [Documentation page](#Documentation) of the Wiki, but some things are simply easier to explain visually.  
 
 
 
