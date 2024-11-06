@@ -42,10 +42,16 @@ AntennaCAT has appeared in several publications during its development, however 
 Some features have been replaced, or removed, during the development process. The first table below summarizes the development of AntennaCAT as it was published in early literature. Table 2 summarizes the major updates (including the staggered release) as the code has become public.
 
 
-Table 1: A Summary of AntennaCAT Features from Early Publication
+Table 1: A Summary of AntennaCAT Features from Early Publication + Collaborative Repos
 | Year | Publication Reference |     Major Features        | 
 |------|-----------------------|---------------------------|
-|      |       |       | 
+|  2022    |        | Early work. Ansys HFSS scripting for automating the parameter sweep of rectangular patch antennas in a Python UI | 
+|          |        |                                   |
+|          |        |                                   |
+|          |        |                                   |
+|          |        |                                   |
+|          |        |                                   |
+|          |        |                                   |
 
 
 Table 2: A Summary of Features from Major Code Releases
@@ -94,17 +100,53 @@ Table 2: A Summary of Features from Major Code Releases
 
 ## Dissertation
 
+This is the 2024 dissertation with documented work and current progress of AntennaCAT:
+
+[1] L. Linkous, “Machine Learning Assisted Optimization for Calculation and Automated Tuning of Antennas,” VCU Scholars Compass, 2024. https://scholarscompass.vcu.edu/etd/7841/ (accessed Oct. 21, 2024).
 
 
-## Conference Papers
+
+## Other Publications
+
+AntennaCAT first appeared in these conference papers:
+
+[2] L. Linkous, E. Karincic, J. Lundquist and E. Topsakal, "Automated Antenna Calculation, Design and Tuning Tool for HFSS," 2023 United States National Committee of URSI National Radio Science Meeting (USNC-URSI NRSM), Boulder, CO, USA, 2023, pp. 229-230, doi: 10.23919/USNC-URSINRSM57470.2023.10043119. [Online:] https://ieeexplore.ieee.org/abstract/document/10043119
+
+
+[3] L. Linkous, J. Lundquist and E. Topsakal, "AntennaCAT: Automated Antenna Design and Tuning Tool," 2023 IEEE USNC-URSI Radio Science Meeting (Joint with AP-S Symposium), Portland, OR, USA, 2023, pp. 89-90, doi: 10.23919/USNC-URSI54200.2023.10289238. [Online:] https://ieeexplore.ieee.org/abstract/document/10289238
+
+
+The following papers were part of the data collection and ML work that went into what would become the Hyperparamter Prediction Network & Dictionary:
+
+[4] L. Linkous and E. Topsakal, "Machine Learning Assisted Optimization Methods for Automated Antenna Design," 2024 United States National Committee of URSI National Radio Science Meeting (USNC-URSI NRSM), Boulder, CO, USA, 2024, pp. 377-378, doi: 10.23919/USNC-URSINRSM60317.2024.10464597. [Online:] https://ieeexplore.ieee.org/abstract/document/10464597
+
+[5] L. Linkous, J. Lundquist, M. Suche and E. Topsakal, "Machine Learning Assisted Hyperparameter Tuning for Optimization," 2024 IEEE INC-USNC-URSI Radio Science Meeting (Joint with AP-S Symposium), Florence, Italy, 2024, pp. 107-108, doi: 10.23919/INC-USNC-URSI61303.2024.10632482.
+
+
+The Antenna Calculator was first debuted at DEF CON 30, and then as an ASEE-presented teaching tool:
+
+[6] ["DEF CON 30 RF Village - Erwin Karincic - Have a SDR? - Design and make your own antennas" PDF link](https://github.com/Dollarhyde/AntennaCalculator/blob/main/Have%20a%20Software%20Defined%20Radio%20-%20Design%20and%20make%20your%20own%20antennas.pdf), and [Dollarhyde's AntennaCalculator](https://github.com/Dollarhyde/AntennaCalculator)
+
+[7] E. Karincic, E. Topsakal, and L. Linkous. "Patch Antenna Calculations and Fabrication Made Simple for Cyber Security Research," 2023 ASEE Annual Conference & Exposition, Baltimore , Maryland, 2023, June. ASEE Conferences, 2023. [Online:] https://peer.asee.org/43974
 
 
 
 ## Supporting Repositories
 
 
+| Base Optimizer | Alternate Version | Quantum-Inspired Optimizer | Surrogate Model Version |
+| ------------- | ------------- | ------------- |------------- |
+| [pso_python](https://github.com/LC-Linkous/pso_python) | [pso_basic](https://github.com/LC-Linkous/pso_python/tree/pso_basic) | [pso_quantum](https://github.com/LC-Linkous/pso_python/tree/pso_quantum)  | |
+| [cat_swarm_python](https://github.com/LC-Linkous/cat_swarm_python) | [sand_cat_python](https://github.com/LC-Linkous/cat_swarm_python/tree/sand_cat_python)| [cat_swarm_quantum](https://github.com/LC-Linkous/cat_swarm_python/tree/cat_swarm_quantum) | |
+| [chicken_swarm_python](https://github.com/LC-Linkous/chicken_swarm_python) | - | [chicken_swarm_quantum](https://github.com/LC-Linkous/chicken_swarm_python/tree/chicken_swarm_quantum)  | |
+| [sweep_python](https://github.com/LC-Linkous/sweep_python)  | *alternates in base repo | -  | - |
+| [bayesian optimization_python](https://github.com/LC-Linkous/bayesian_optimization_python)  | -| - | *interchangeable surrogate models <br> included in base repo |
+| [multi_glods_python](https://github.com/LC-Linkous/multi_glods_python)| - | - | |
 
 
+The [Objective Function Test Suite](https://github.com/LC-Linkous/objective_function_suite) is now public. A subset of these functions were used to collect data on optimizer performance. 
+
+The stand-alone [CLI Antenna Calculator repository](https://github.com/Dollarhyde/AntennaCalculator) by [Dollarhyde](https://github.com/Dollarhyde).
 
 
 
