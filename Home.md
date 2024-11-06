@@ -53,21 +53,12 @@ Table 1: A Summary of AntennaCAT Features from Early Publication + Collaborative
 |  July 2023    | ["AntennaCAT: Automated Antenna Design and Tuning Tool"](https://ieeexplore.ieee.org/abstract/document/10289238) | <ul><li>Multi-EM simulation software unit testing started</li><li>binary grid-based genetic algorithm in official IEEE print</li> <li> ML work: neural networks, Bayesian framework, fuzzy logic controller testing. rule-engines are being used, but they're highly restrictive. Looking for alternatives.</li></ul> |
 | Jan. 2024| ["Machine Learning Assisted Optimization Methods for Automated Antenna Design"](https://ieeexplore.ieee.org/abstract/document/10464597)       |  Data mining the 60,000+ rectangular patch antenna parameter sweep data collection to create rule-engines, explore SVM, and work towards an on-line fuzzy logic controller. Features a repository with tutorials at [2024-URSI-NRSM-1265](https://github.com/LC-Linkous/2024-URSI-NRSM-1265) |
 | July 2024| ["Machine Learning Assisted Hyperparameter Tuning for Optimization"](https://ieeexplore.ieee.org/abstract/document/10632482)  | <ul><li>First shift over to PSO as an optimizer.</li><li>Focusing on exploring regression-based machine learning model</li><li> Presentation was the first mention of the 12 optimizers being integrated into AntennaCAT and the focus to offline training for initial hyperparameter values based on known problem dimensionality</li><li> The expanded [Objective Function Test Suite](https://github.com/LC-Linkous/objective_function_suite) has been released to go with this paper</li> |
-| July/Aug 2024         |  The collection, update, and release of the 12 optimizer variations being integrated into AntennaCAT. These optimizers are stand-alone, but use state machine logic so that they can be integrated into AntennaCAT or other simulation software automation processes.
-| <ul><li> </li>
-<li> </li>
-<li> </li>
-<li> </li>
-<li> </li>
-<li> </li>
-<li> </li>
-<li> </li>
-<li> </li>
-<li> </li>                                  |
-| Aug. 2024    |  ["Machine Learning Assisted Optimization for Calculation and Automated Tuning of Antennas"](https://scholarscompass.vcu.edu/etd/7841/)      |                                   |
+| July/Aug 2024         | |  The collection, update, and release of the 12 optimizer variations being integrated into AntennaCAT. These optimizers are stand-alone, but use state machine logic so that they can be integrated into AntennaCAT or other simulation software automation processes. Why these optimizers? They were common in literature, some are experimental, and some are a little bit silly. AntennaCAT is meant to be expanded and experimental. <ul><li>[pso_python](https://github.com/LC-Linkous/pso_python)</li> <li>[pso_basic](https://github.com/LC-Linkous/pso_python/tree/pso_basic)</li> <li>[pso_quantum](https://github.com/LC-Linkous/pso_python/tree/pso_quantum)</li> <li>[cat_swarm_python](https://github.com/LC-Linkous/cat_swarm_python)</li> <li>[sand_cat_python](https://github.com/LC-Linkous/cat_swarm_python/tree/sand_cat_python)</li> <li>[cat_swarm_quantum](https://github.com/LC-Linkous/cat_swarm_python/tree/cat_swarm_quantum)</li><li>[chicken_swarm_python](https://github.com/LC-Linkous/chicken_swarm_python)</li><li>[chicken_swarm_quantum](https://github.com/LC-Linkous/chicken_swarm_python/tree/chicken_swarm_quantum)</li> <li>[sweep_python](https://github.com/LC-Linkous/sweep_python), has alternate configs in base repo, not branches</li> <li>[bayesian optimization_python](https://github.com/LC-Linkous/bayesian_optimization_python)</li>
+<li>[multi_glods_python](https://github.com/LC-Linkous/multi_glods_python)</li>                                  |
+| Aug. 2024    |  ["Machine Learning Assisted Optimization for Calculation and Automated Tuning of Antennas"](https://scholarscompass.vcu.edu/etd/7841/)      | The dissertation on AntennaCAT, featuring documentation and references for the online, offline, and ML model dictionary choices.|
+
 * see the [list of publications](#publications-and-related-projects) for full publication information 
 
- L. Linkous, “Machine Learning Assisted Optimization for Calculation and Automated Tuning of Antennas,” VCU Scholars Compass, 2024. https://scholarscompass.vcu.edu/etd/7841/ (accessed Oct. 21, 2024).
 
 
 
