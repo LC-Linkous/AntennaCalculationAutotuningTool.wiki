@@ -39,6 +39,12 @@
 # Quick Start Guide
 ---
 
+## I'm a Professional at GitHub and Everything Python
+(same tutorial just further down the page)
+
+
+## I'm New at This or Need a Refresher
+
 
 
 
