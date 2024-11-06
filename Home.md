@@ -45,13 +45,26 @@ Some features have been replaced, or removed, during the development process. Th
 Table 1: A Summary of AntennaCAT Features from Early Publication + Collaborative Repos
 | Year | Publication Reference |     Major Features        | 
 |------|-----------------------|---------------------------|
-|  2022    |        | Early work. Ansys HFSS scripting for automating the parameter sweep of rectangular patch antennas in a Python UI | 
+|  2022     |        | Early work. Ansys HFSS scripting for automating the parameter sweep of rectangular patch antennas in a Python UI | 
+|  Aug. 2022|  [[6]](https://github.com/Dollarhyde/AntennaCalculator/blob/main/Have%20a%20Software%20Defined%20Radio%20-%20Design%20and%20make%20your%20own%20antennas.pdf)  |  [Dollarhyde's AntennaCalculator](https://github.com/Dollarhyde/AntennaCalculator) presented at DEF CON 30 RF Village  |
+|  Jan. 2023    |  [[2]](https://ieeexplore.ieee.org/abstract/document/10043119) |  First public release: <br>
+* Ansys HFSS only automation, DIY integration
+* GUI interface 
+* Integrated Antenna Calculator. Expands AntennaCAT from just Rectangular Patch parameter sweep
+* Batch data collection, report generation
+* Loading in existing scripts, automated parameter detection
+* Early ML attempts: SVM, Rule-Engine on the 3 topologies 
+|
 |          |        |                                   |
 |          |        |                                   |
 |          |        |                                   |
 |          |        |                                   |
 |          |        |                                   |
-|          |        |                                   |
+
+[6] ["DEF CON 30 RF Village - Erwin Karincic - Have a SDR? - Design and make your own antennas" PDF link](https://github.com/Dollarhyde/AntennaCalculator/blob/main/Have%20a%20Software%20Defined%20Radio%20-%20Design%20and%20make%20your%20own%20antennas.pdf), and [Dollarhyde's AntennaCalculator](https://github.com/Dollarhyde/AntennaCalculator)
+
+
+* see the [list of publications](#publications-and-related-projects) for full publication information 
 
 
 Table 2: A Summary of Features from Major Code Releases
@@ -108,7 +121,7 @@ This is the 2024 dissertation with documented work and current progress of Anten
 
 ## Other Publications
 
-AntennaCAT first appeared in these conference papers:
+**AntennaCAT first appeared in these conference papers:**
 
 [2] L. Linkous, E. Karincic, J. Lundquist and E. Topsakal, "Automated Antenna Calculation, Design and Tuning Tool for HFSS," 2023 United States National Committee of URSI National Radio Science Meeting (USNC-URSI NRSM), Boulder, CO, USA, 2023, pp. 229-230, doi: 10.23919/USNC-URSINRSM57470.2023.10043119. [Online:] https://ieeexplore.ieee.org/abstract/document/10043119
 
@@ -116,14 +129,14 @@ AntennaCAT first appeared in these conference papers:
 [3] L. Linkous, J. Lundquist and E. Topsakal, "AntennaCAT: Automated Antenna Design and Tuning Tool," 2023 IEEE USNC-URSI Radio Science Meeting (Joint with AP-S Symposium), Portland, OR, USA, 2023, pp. 89-90, doi: 10.23919/USNC-URSI54200.2023.10289238. [Online:] https://ieeexplore.ieee.org/abstract/document/10289238
 
 
-The following papers were part of the data collection and ML work that went into what would become the Hyperparamter Prediction Network & Dictionary:
+**The following papers were part of the data collection and ML work that went into what would become the Hyperparamter Prediction Network & Dictionary:**
 
 [4] L. Linkous and E. Topsakal, "Machine Learning Assisted Optimization Methods for Automated Antenna Design," 2024 United States National Committee of URSI National Radio Science Meeting (USNC-URSI NRSM), Boulder, CO, USA, 2024, pp. 377-378, doi: 10.23919/USNC-URSINRSM60317.2024.10464597. [Online:] https://ieeexplore.ieee.org/abstract/document/10464597
 
 [5] L. Linkous, J. Lundquist, M. Suche and E. Topsakal, "Machine Learning Assisted Hyperparameter Tuning for Optimization," 2024 IEEE INC-USNC-URSI Radio Science Meeting (Joint with AP-S Symposium), Florence, Italy, 2024, pp. 107-108, doi: 10.23919/INC-USNC-URSI61303.2024.10632482.
 
 
-The Antenna Calculator was first debuted at DEF CON 30, and then as an ASEE-presented teaching tool:
+**The Antenna Calculator was first debuted at DEF CON 30, and then as an ASEE-presented teaching tool:**
 
 [6] ["DEF CON 30 RF Village - Erwin Karincic - Have a SDR? - Design and make your own antennas" PDF link](https://github.com/Dollarhyde/AntennaCalculator/blob/main/Have%20a%20Software%20Defined%20Radio%20-%20Design%20and%20make%20your%20own%20antennas.pdf), and [Dollarhyde's AntennaCalculator](https://github.com/Dollarhyde/AntennaCalculator)
 
