@@ -5,7 +5,7 @@ Navigation
 * [What is AntennaCAT](#what-is-antennacat)
 * [Past Releases](#past-releases)
 * [Getting Started](#getting-started)
-* [Where Can I Find More Information](i#where-can-i-find-more-information)
+* [Where Can I Find More Information](#where-can-i-find-more-information)
 * [Publications and Related Projects](#publications-and-related-projects)
 
 ## [Documentation](Documentation)
