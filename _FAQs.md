@@ -1,1 +1,0 @@
-test FAQs page
