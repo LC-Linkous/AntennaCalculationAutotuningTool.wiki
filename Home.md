@@ -66,12 +66,24 @@ Table 2: A Summary of Features from Major Code Releases
 # Getting Started
 ---
 
-## I'm a Professional at GitHub and Everything Python
-(same tutorial just further down the page)
+AntennaCAT is available as open-source software. In this case, that means:
+* The software is provided AS-IS. There's no professional team working on the AntennaCAT software, so it will likely have bugs as the features grow and we get through the early releases. However, AntennaCAT has been through enough testing for researchers and those wanting to do some experimenting.
+* The documentation is in-progress. AntennaCAT is a living project, so features may be a bit ahead of the documentation. 
+* It's free. You pay nothing for AntennaCAT. You also do not need an account to download the latest version of AntennaCAT. 
+ * You shouldn't need an account to download ANY version of AntennaCAT, but stable-version hosting may be backed up on a different platform for redundancy. 
 
 
-## I'm New at This or Need a Refresher
+You can contribute by:
+* Reporting bugs in the 'issues' tab at the top of the page.
+ * Before doing so, see if you are experiencing a known issue by checking the [Known Issues section](#Updates-&-Errata#known-issues) on the Updates & Errata page. We may have a fix in progress!
+* Eventually we will be accepting community bug fixes and contributions
 
+And with that, to get started ....
+
+If you're familiar with GitHub, Python, and have a favorite Python-supporting IDE, you can [download AntennaCAT from the main page](https://github.com/LC-Linkous/AntennaCalculationAutotuningTool) and use the README to get started. It is recommended to check out the [Documentation page](#Documentation#quick-start-guide) for suggested Python versions and virtual environment settings.
+
+
+If you're new to GitHub, coding (or just Python), or you just need a refresher, start with the [Documentation page](#Documentation#quick-start-guide), and then check out some of the detailed tutorials linked there. General tutorials and documentation are also [linked below](#where-can-i-find-more-information).
 
 
 
