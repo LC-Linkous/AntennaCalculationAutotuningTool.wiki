@@ -52,10 +52,23 @@ Table 1: A Summary of AntennaCAT Features from Early Publication + Collaborative
 |  June. 2023   |  ["Patch Antenna Calculations and Fabrication Made Simple for Cyber Security Research"](https://peer.asee.org/43974)      |  first educational conference publication of the Antenna Calculator |
 |  July 2023    | ["AntennaCAT: Automated Antenna Design and Tuning Tool"](https://ieeexplore.ieee.org/abstract/document/10289238) | <ul><li>Multi-EM simulation software unit testing started</li><li>binary grid-based genetic algorithm in official IEEE print</li> <li> ML work: neural networks, Bayesian framework, fuzzy logic controller testing. rule-engines are being used, but they're highly restrictive. Looking for alternatives.</li></ul> |
 | Jan. 2024| ["Machine Learning Assisted Optimization Methods for Automated Antenna Design"](https://ieeexplore.ieee.org/abstract/document/10464597)       |  Data mining the 60,000+ rectangular patch antenna parameter sweep data collection to create rule-engines, explore SVM, and work towards an on-line fuzzy logic controller. Features a repository with tutorials at [2024-URSI-NRSM-1265](https://github.com/LC-Linkous/2024-URSI-NRSM-1265) |
-| July 2024| ["Machine Learning Assisted Hyperparameter Tuning for Optimization"](https://ieeexplore.ieee.org/abstract/document/10632482)  | <ul><li>First shift over to PSO as an optimizer.</li><li>Focusing on exploring regression-based machine learning model</li><li> Presentation was the first mention of the 12 optimizers being integrated into AntennaCAT and the focus to offline training for initial hyperparameter values based on known problem dimensionality</li> |
-|          |        |                                   |
-|          |        |                                   |
+| July 2024| ["Machine Learning Assisted Hyperparameter Tuning for Optimization"](https://ieeexplore.ieee.org/abstract/document/10632482)  | <ul><li>First shift over to PSO as an optimizer.</li><li>Focusing on exploring regression-based machine learning model</li><li> Presentation was the first mention of the 12 optimizers being integrated into AntennaCAT and the focus to offline training for initial hyperparameter values based on known problem dimensionality</li><li> The expanded [Objective Function Test Suite](https://github.com/LC-Linkous/objective_function_suite) has been released to go with this paper</li> |
+| July/Aug 2024         |  The collection, update, and release of the 12 optimizer variations being integrated into AntennaCAT. These optimizers are stand-alone, but use state machine logic so that they can be integrated into AntennaCAT or other simulation software automation processes.
+| <ul><li> </li>
+<li> </li>
+<li> </li>
+<li> </li>
+<li> </li>
+<li> </li>
+<li> </li>
+<li> </li>
+<li> </li>
+<li> </li>                                  |
+| Aug. 2024    |  ["Machine Learning Assisted Optimization for Calculation and Automated Tuning of Antennas"](https://scholarscompass.vcu.edu/etd/7841/)      |                                   |
 * see the [list of publications](#publications-and-related-projects) for full publication information 
+
+ L. Linkous, “Machine Learning Assisted Optimization for Calculation and Automated Tuning of Antennas,” VCU Scholars Compass, 2024. https://scholarscompass.vcu.edu/etd/7841/ (accessed Oct. 21, 2024).
+
 
 
 Table 2: A Summary of Features from Major Code Releases
@@ -101,6 +114,9 @@ Table 2: A Summary of Features from Major Code Releases
 
 # Publications and Related Projects
 ---
+This section lists publications and presentations that on materials that have done into the development of AntennaCAT rather than an exhaustive list of all publications that used or mentioned AntennaCAT in early development. 
+
+
 
 ## Dissertation
 
