@@ -18,18 +18,18 @@ Before that, however, we're releasing documentation on how to get started, set u
 
 
 **Table of Contents**
-* [What is AntennaCAT?](#what-is-antennacat)
-* [Past Releases](#past-releases)
-* [Getting Started](#getting-started)
-* [Where Can I Find More Information?](#getting-started)
-  * [Documentation](#documentation)
-  * [Guides and Tutorials](#guides-and-tutorials)
-  * [Blog Pages](#blog-pages)
-  * [Video Tutorials and Examples](#video-tutorials-and-examples)
-* [Publications and Related Projects](#publications-and-related-projects)
-  * [Dissertation](#dissertation)
-  * [Other Publications](#other-publications)
-  * [Supporting Repositories](#supporting-repositories)
+* [What is AntennaCAT?](Home#what-is-antennacat)
+* [Past Releases](Home#past-releases)
+* [Getting Started](Home#getting-started)
+* [Where Can I Find More Information?](Home#getting-started)
+  * [Documentation](Home#documentation)
+  * [Guides and Tutorials](Home#guides-and-tutorials)
+  * [Blog Pages](Home#blog-pages)
+  * [Video Tutorials and Examples](Home#video-tutorials-and-examples)
+* [Publications and Related Projects](Home#publications-and-related-projects)
+  * [Dissertation](Home#dissertation)
+  * [Other Publications](Home#other-publications)
+  * [Supporting Repositories](Home#supporting-repositories)
 
 
 # What is AntennaCAT?
@@ -63,7 +63,7 @@ Table 1: A Summary of AntennaCAT Features from Early Publication + Collaborative
 | July/Aug 2024         | |  The collection, update, and release of the optimizer variations being integrated into AntennaCAT. These optimizers are stand-alone, but use state machine logic so that they can be integrated into AntennaCAT or other simulation software automation processes. Why these optimizers? They were common in literature, some are experimental, and some are a little bit silly. AntennaCAT is meant to be expanded and experimental. <ul><li>[pso_python](https://github.com/LC-Linkous/pso_python)</li> <li>[pso_basic](https://github.com/LC-Linkous/pso_python/tree/pso_basic)</li> <li>[pso_quantum](https://github.com/LC-Linkous/pso_python/tree/pso_quantum)</li> <li>[cat_swarm_python](https://github.com/LC-Linkous/cat_swarm_python)</li> <li>[sand_cat_python](https://github.com/LC-Linkous/cat_swarm_python/tree/sand_cat_python)</li> <li>[cat_swarm_quantum](https://github.com/LC-Linkous/cat_swarm_python/tree/cat_swarm_quantum)</li><li>[chicken_swarm_python](https://github.com/LC-Linkous/chicken_swarm_python)</li><li>[chicken_swarm_quantum](https://github.com/LC-Linkous/chicken_swarm_python/tree/chicken_swarm_quantum)</li> <li>[sweep_python](https://github.com/LC-Linkous/sweep_python), has alternate configs in base repo, not branches</li> <li>[bayesian optimization_python](https://github.com/LC-Linkous/bayesian_optimization_python)</li><li>[multi_glods_python](https://github.com/LC-Linkous/multi_glods_python)</li>                                  |
 | Aug. 2024    |  ["Machine Learning Assisted Optimization for Calculation and Automated Tuning of Antennas"](https://scholarscompass.vcu.edu/etd/7841/)      | The dissertation on AntennaCAT, featuring documentation and references for the online, offline, and ML model dictionary choices.|
 
-* see the [list of publications](#publications-and-related-projects) for full publication information 
+* see the [list of publications](Home#publications-and-related-projects) for full publication information 
 
 
 
@@ -95,7 +95,7 @@ And with that, to get started ....
 If you're familiar with GitHub, Python, and have a favorite Python-supporting IDE, you can [download AntennaCAT from the main page](https://github.com/LC-Linkous/AntennaCalculationAutotuningTool) and use the README to get started. It is recommended to check out the [Documentation page](Documentation#quick-start-guide) for suggested Python versions and virtual environment settings.
 
 
-If you're new to GitHub, coding (or just Python), or you just need a refresher, start with the [Documentation page](Documentation#quick-start-guide), and then check out some of the detailed tutorials linked there. General tutorials and documentation are also [linked below](#where-can-i-find-more-information).
+If you're new to GitHub, coding (or just Python), or you just need a refresher, start with the [Documentation page](Documentation#quick-start-guide), and then check out some of the detailed tutorials linked there. General tutorials and documentation are also [linked below](Home#where-can-i-find-more-information).
 
 
 
