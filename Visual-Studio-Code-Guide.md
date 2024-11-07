@@ -1,0 +1,1 @@
+VS code and virtual environment setup for the 'starting from scratch' approach. linked from guides
