@@ -1,5 +1,5 @@
 <p align="center">
- <img src="https://github.com/LC-Linkous/AntennaCalculationAutotuningTool/blob/main/media/antennaCAT-icons/transparent-antennaCAT-logo.png" height="200" >
+ <img src="imgs/transparent-antennaCAT-logo.png" height="200" >
 </p>
 
 Welcome to the AntennaCAT wiki!
@@ -76,14 +76,12 @@ If you're new to GitHub, coding (or just Python), or you just need a refresher, 
 # Where Can I Find More Information?
 ---
 
-<p align="center">
- <img src="imgs/documents_icon.png" height="150" >
-</p>
-
-
 
 ## Documentation
 
+<p align="center">
+ <img src="imgs/documents_icon.png" height="150" >
+</p>
 
 
 Full documentation starts on the [Documentation page](Documentation). This is the primary page for any information, guides, tutorials, or other references for the AntennaCAT repository. 
@@ -91,10 +89,19 @@ Full documentation starts on the [Documentation page](Documentation). This is th
 
 ## Guides and Tutorials
 
+<p align="center">
+ <img src="imgs/documents_icon.png" height="150" >
+</p>
+
 [Guides and Tutorials](Guides-and-Tutorials) have their own page! While mentioned in the documentation, these pages are intended to be supplemental resources for users to explore and experiment with on their own.
 
 
 ## Blog Pages
+
+<p align="center">
+ <img src="imgs/blog_icon.png" height="150" >
+</p>
+
 As part of the documentation process, informal blog posts will be released on [LC-Linkous' project page](https://lc-linkous.github.io/). These include general use notes, small feature updates, and things not important enough to make it to the main documentation of the Wiki.
 
 Check for the [#antennacat tag!](https://lc-linkous.github.io/tags/antennacat/)
@@ -102,6 +109,11 @@ Check for the [#antennacat tag!](https://lc-linkous.github.io/tags/antennacat/)
 
 
 ## Video Tutorials and Examples
+
+<p align="center">
+ <img src="imgs/video_tutorial_icon.png" height="150" >
+</p>
+
 Under construction!
 <p>
 Video tutorials and examples will be released after the first few code release updates. The primary documentation will always be the [Documentation page](Documentation) of the Wiki, but some things are simply easier to explain visually.  
@@ -110,6 +122,12 @@ Video tutorials and examples will be released after the first few code release u
 
 # Publications and Related Projects
 ---
+
+<p align="center">
+ <img src="imgs/publications_icon.png" height="150" >
+</p>
+
+
 This section lists publications and presentations that on materials that have done into the development of AntennaCAT rather than an exhaustive list of all publications that used or mentioned AntennaCAT in early development. 
 
 
