@@ -76,6 +76,12 @@ If you're new to GitHub, coding (or just Python), or you just need a refresher, 
 # Where Can I Find More Information?
 ---
 
+<p align="center">
+ <img src="imgs/documents_icon.png" height="150" >
+</p>
+
+
+
 ## Documentation
 
 
