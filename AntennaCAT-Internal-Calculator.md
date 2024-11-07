@@ -1,0 +1,1 @@
+this provides brief examples of using the internal calculator and information on what equations are used
