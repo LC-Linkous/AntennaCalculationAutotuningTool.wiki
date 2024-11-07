@@ -3,7 +3,7 @@ Navigation
 ## [Home](Home)
 * [What's New](Home#whats-new)
 * [What is AntennaCAT](Home#what-is-antennacat)
-* [Past Releases](Home#past-releases)
+* [Code Releases](Home#code-releases)
 * [Getting Started](Home#getting-started)
 * [Where Can I Find More Information](Home#where-can-i-find-more-information)
 * [Publications and Related Projects](Home#publications-and-related-projects)
