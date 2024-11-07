@@ -54,16 +54,16 @@ Some features have been replaced, or removed, during the development process. In
 ---
 
 AntennaCAT is available as open-source software. In this case, that means:
-* The software is provided AS-IS. There's no full-time dedicated team working on the AntennaCAT software, so it will likely have bugs as the features grow and we get through the early releases. However, AntennaCAT has been through enough testing for researchers and those wanting to do some experimenting.
-* The documentation is in-progress. AntennaCAT is a living project, so features may be a bit ahead of the documentation. 
-* It's free. You pay nothing for AntennaCAT. You also do not need an account to download the latest version of AntennaCAT. 
- * You shouldn't need an account to download ANY version of AntennaCAT, but stable-version hosting may be backed up on a different platform for redundancy. 
+> * The software is provided AS-IS. There's no full-time dedicated team working on the AntennaCAT software, so it will likely have bugs as the features grow and we get through the early releases. However, AntennaCAT has been through enough testing for researchers and those wanting to do some experimenting.
+> * The documentation is in-progress. AntennaCAT is a living project, so features may be a bit ahead of the documentation. 
+> * It's free. You pay nothing for AntennaCAT. You also do not need an account to download the latest version of AntennaCAT. 
+>  * You shouldn't need an account to download ANY version of AntennaCAT, but stable-version hosting may be backed up on a different platform for redundancy. 
 
 
 You can contribute by:
-* Reporting bugs in the 'issues' tab at the top of the page.
- * Before doing so, see if you are experiencing a known issue by checking the [Known Issues section](Updates-&-Errata#known-issues) on the Updates & Errata page. We may have a fix in progress!
-* Eventually we will be accepting community bug fixes and contributions
+> * Reporting bugs in the 'issues' tab at the top of the page.
+>  * Before doing so, see if you are experiencing a known issue by checking the [Known Issues section](Updates-&-Errata#known-issues) on the Updates & Errata page. We may have a fix in progress!
+> * Eventually we will be accepting community bug fixes and contributions
 
 And with that, to get started ....
 
