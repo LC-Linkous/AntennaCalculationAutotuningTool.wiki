@@ -103,6 +103,8 @@ Full documentation starts on the [Documentation page](Documentation). This is th
  <img src="imgs/blog_icon.png" height="150" >
 </p>
 
+Under construction!
+
 As part of the documentation process, informal blog posts will be released on [LC-Linkous' project page](https://lc-linkous.github.io/). These include general use notes, small feature updates, and things not important enough to make it to the main documentation of the Wiki.
 
 Check for the [#antennacat tag!](https://lc-linkous.github.io/tags/antennacat/)
