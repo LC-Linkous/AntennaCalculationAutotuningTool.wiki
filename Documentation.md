@@ -1,10 +1,4 @@
-
-
-# How to Use this Document
----
-
-
-
+This is the primary documentation page for the AntennaCAT software suite. To keep information centralized, this page collects references and links to other Wiki pages together in the sections outlined by the Table of Contents below.
 
 
 ---
