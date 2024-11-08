@@ -90,7 +90,7 @@ Theoretically, AntennaCAT can be used with cluster licenses and on remote server
 "Quick start" on a GitHub project is a little like a "choose your own adventure" book. This section will link you to the appropriate section in one of the guides based on what you want to with the AntennaCAT software suite. 
 
 
-1. ** I want to Download and Run AntennaCAT. Nothing else.**
+## **I want to Download and Run AntennaCAT. Nothing else.**
 
 Easy enough! There's 3 things you need:
    * An IDE that runs Python
@@ -100,6 +100,10 @@ Easy enough! There's 3 things you need:
 If you're a professional at GitHub and everything Python, refer to the README for installing the requirements & the program entry point.
 
 If you're new at this or need a refresher, check out the following sections in the [Getting Started Guide](https://github.com/LC-Linkous/AntennaCalculationAutotuningTool/wiki/Getting-Started-Guide).
+
+* 
+
+
 
 
 
