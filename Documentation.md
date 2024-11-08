@@ -103,7 +103,7 @@ If you're new at this or need a refresher, check out the following sections in t
 * An IDE that runs Python
   * I don't know what an IDE is. 
     * [Start Here](Getting-Started-Guide#what-is-an-ide)
-  *  I've never used Python. 
+  * I've never used Python. 
     * Read the [Choosing an IDE](Getting-Started-Guide#choosing-an-ide) section, and then the [Working with Python](Getting-Started-Guide#working-with-python) section.
     * If you are unsure about IDE setup, refer to our guide on [setting up VSCode for Python](Getting-Started-Guide#visual-studio-code-setup-walk-through).
   * I need help with all of this.
