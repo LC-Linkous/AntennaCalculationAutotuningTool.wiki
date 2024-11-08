@@ -4,21 +4,16 @@ This is the primary documentation page for the AntennaCAT software suite. To kee
 ---
 
 **Table of Contents**
-* [What is AntennaCAT?](#what-is-antennacat)
-* [Official Releases](#official-releases)
-* [Electromagnetic Simulation Software Licenses]()
-* [Quick Start Guide](#quick-start-guide)
-* [Downloading and Running AntennaCAT](#downloading-and-running-antennacat)
-* [Settings](#settings)
-* [Using AntennaCAT](#using-antennacat)
-* [Design]()
-  * [Using the Calculator]()
-  * [Using a Replication Study]()
-  * [Importing an Existing Script]()
-  * [Loading an Existing Project Path]()
-* [Using AntennaCAT]()
-* [Design and Replication Studies]()
-* [Optimizers]()
+* [What is AntennaCAT?](Documentation#what-is-antennacat)
+* [Official Releases](Documentation#official-releases)
+* [Electromagnetic Simulation Software Licenses](Documentation)
+* [Quick Start Guide](Documentation#quick-start-guide)
+* [Downloading and Running AntennaCAT](Documentation#downloading-and-running-antennacat)
+* [Settings](Documentation#settings)
+* [Using AntennaCAT](Documentation#using-antennacat)
+* [Using AntennaCAT](Documentation)
+* [Design and Replication Studies](Documentation)
+* [Optimizers](Documentation)
 * [Publications and Related Projects](Documentation#publications-and-related-projects)
   * [Dissertation](Documentation#dissertation)
   * [Other Publications](Documentation#other-publications)
@@ -64,7 +59,7 @@ Table 1: A Summary of AntennaCAT Features from Early Publication + Collaborative
 | July/Aug 2024         | |  The collection, update, and release of the optimizer variations being integrated into AntennaCAT. These optimizers are stand-alone, but use state machine logic so that they can be integrated into AntennaCAT or other simulation software automation processes. Why these optimizers? They were common in literature, some are experimental, and some are a little bit silly. AntennaCAT is meant to be expanded and experimental. <ul><li>[pso_python](https://github.com/LC-Linkous/pso_python)</li> <li>[pso_basic](https://github.com/LC-Linkous/pso_python/tree/pso_basic)</li> <li>[pso_quantum](https://github.com/LC-Linkous/pso_python/tree/pso_quantum)</li> <li>[cat_swarm_python](https://github.com/LC-Linkous/cat_swarm_python)</li> <li>[sand_cat_python](https://github.com/LC-Linkous/cat_swarm_python/tree/sand_cat_python)</li> <li>[cat_swarm_quantum](https://github.com/LC-Linkous/cat_swarm_python/tree/cat_swarm_quantum)</li><li>[chicken_swarm_python](https://github.com/LC-Linkous/chicken_swarm_python)</li><li>[chicken_swarm_quantum](https://github.com/LC-Linkous/chicken_swarm_python/tree/chicken_swarm_quantum)</li> <li>[sweep_python](https://github.com/LC-Linkous/sweep_python), has alternate configs in base repo, not branches</li> <li>[bayesian optimization_python](https://github.com/LC-Linkous/bayesian_optimization_python)</li><li>[multi_glods_python](https://github.com/LC-Linkous/multi_glods_python)</li>                                  |
 | Aug. 2024    |  ["Machine Learning Assisted Optimization for Calculation and Automated Tuning of Antennas"](https://scholarscompass.vcu.edu/etd/7841/)      | The dissertation on AntennaCAT, featuring documentation and references for the online, offline, and ML model dictionary choices.|
 
-* see the [list of publications](Home#publications-and-related-projects) for full publication information 
+* see the [list of publications](Documentation#publications-and-related-projects) for full publication information 
 
 
 
