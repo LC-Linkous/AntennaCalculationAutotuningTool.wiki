@@ -90,7 +90,7 @@ Theoretically, AntennaCAT can be used with cluster licenses and on remote server
 "Quick start" on a GitHub project is a little like a "choose your own adventure" book. This section will link you to the appropriate section in one of the guides based on what you want to with the AntennaCAT software suite. 
 
 
-## **I want to Download and Run AntennaCAT. Nothing else.**
+## **I want to Download and Run AntennaCAT **
 
 Easy enough! There's 3 things you need:
    * An IDE that runs Python
@@ -99,37 +99,28 @@ Easy enough! There's 3 things you need:
 
 If you're a professional at GitHub and everything Python, refer to the README for installing the requirements & the program entry point.
 
-If you're new at this or need a refresher, check out the following sections in the [Getting Started Guide](https://github.com/LC-Linkous/AntennaCalculationAutotuningTool/wiki/Getting-Started-Guide).
-
-* 
-
-
-
-
-
-
-
-**
-
-
-
-
-
-
+If you're new at this or need a refresher, check out the following sections in the [Getting Started Guide](https://github.com/LC-Linkous/AntennaCalculationAutotuningTool/wiki/Getting-Started-Guide):
+    * An IDE that runs Python
+        *  I don't know what an IDE is. 
+            * [Start Here]()
+        *  I've never used Python. 
+            * Read the [Choosing an IDE]() section, and then the [Working with Python]() section.
+            * If you are unsure about IDE setup, refer to our guide on [setting up VSCode for Python]().
+        * I need help with all of this.
+            * Start by reading the [Getting Started Guide]() and following the [Visual Studio Code Setup Walk Through]() for setup.
+            * Then, start with [Using AntennaCAT](Documentation#using-AntennaCAT) below.
+    * The EM simulation software license
+        * AntennaCAT does not provide any software licenses. You must purchase a license for your preferred EM simulation software.
+        * Refer to the [Past Releases](Documentation#past-releases) section for current integration progress.
+    * The downloaded AntennaCAT code.
+        * Refer to the [Downloading and Running AntennaCAT]( ) section in the Getting Started Guide. 
 
 
+## **Contributing to AntennaCAT**
 
+Under construction!
 
-
-
-## I'm a Professional at GitHub and Everything Python
-(same tutorial just further down the page)
-
-
-## I'm New at This or Need a Refresher
-
-
-
+We deeply appreciate your interest in contributing to AntennaCAT. Right now we're getting through the official first code release and documentation, so please be patient. 
 
 
 # Downloading and Running AntennaCAT
