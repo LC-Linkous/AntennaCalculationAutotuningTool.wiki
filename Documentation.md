@@ -100,20 +100,20 @@ Easy enough! There's 3 things you need:
 If you're a professional at GitHub and everything Python, refer to the README for installing the requirements & the program entry point.
 
 If you're new at this or need a refresher, check out the following sections in the [Getting Started Guide](https://github.com/LC-Linkous/AntennaCalculationAutotuningTool/wiki/Getting-Started-Guide):
-    * An IDE that runs Python
-        *  I don't know what an IDE is. 
-            * [Start Here]()
-        *  I've never used Python. 
-            * Read the [Choosing an IDE]() section, and then the [Working with Python]() section.
-            * If you are unsure about IDE setup, refer to our guide on [setting up VSCode for Python]().
-        * I need help with all of this.
-            * Start by reading the [Getting Started Guide]() and following the [Visual Studio Code Setup Walk Through]() for setup.
-            * Then, start with [Using AntennaCAT](Documentation#using-AntennaCAT) below.
-    * The EM simulation software license
-        * AntennaCAT does not provide any software licenses. You must purchase a license for your preferred EM simulation software.
-        * Refer to the [Past Releases](Documentation#past-releases) section for current integration progress.
-    * The downloaded AntennaCAT code.
-        * Refer to the [Downloading and Running AntennaCAT]( ) section in the Getting Started Guide. 
+* An IDE that runs Python
+  * I don't know what an IDE is. 
+    * [Start Here](Getting-Started-Guide#what-is-an-ide)
+  *  I've never used Python. 
+    * Read the [Choosing an IDE](Getting-Started-Guide#choosing-an-ide) section, and then the [Working with Python](Getting-Started-Guide#working-with-python) section.
+    * If you are unsure about IDE setup, refer to our guide on [setting up VSCode for Python](Getting-Started-Guide#visual-studio-code-setup-walk-through).
+  * I need help with all of this.
+    * Start by reading the [Getting Started Guide](Getting-Started-Guide) and following the [Visual Studio Code Setup Walk Through](Getting-Started-Guide#visual-studio-code-setup-walk-through) for setup.
+    * Then, start with [Using AntennaCAT](Documentation#using-AntennaCAT) below.
+* The EM simulation software license
+  * AntennaCAT does not provide any software licenses. You must purchase a license for your preferred EM simulation software.
+  * Refer to the [Past Releases](Documentation#past-releases) section for current integration progress.
+  * The downloaded AntennaCAT code.
+    * Refer to the [Downloading and Running AntennaCAT](Getting-Started-Guide#downloading-and-running-antennacat) section in the Getting Started Guide. 
 
 
 ## **Contributing to AntennaCAT**
@@ -126,21 +126,34 @@ We deeply appreciate your interest in contributing to AntennaCAT. Right now we'r
 # Downloading and Running AntennaCAT
 ---
 
+Full instructions on how to [Download and Run AntennaCAT](Getting-Started-Guide#downloading-and-running-antennacat) are on the [Getting Started Guide](Getting-Started-Guide).
 
 
-# Settings
----
+If you don't have a GitHub account, you can still download the code as a .zip folder and open it in your favorite IDE.
+* If you aren't sure what an IDE is, please refer to [this section in the Getting Started Guide](Getting-Started-Guide#what-is-an-ide).
+
+
+If you aren't sure how to set up an IDE with Python or install requirements, refer to our [Getting Started Guide](Getting-Started-Guide):
+* [Working with Python](Getting-Started-Guide#working-with-python)
+* An example for [setting up and configuring Visual Studio Code](Getting-Started-Guide#visual-studio-code-setup-walk-through)
+
+
+If you need help importing downloaded code into the IDE:
+* See the 'importing project code' in the [Download and Run AntennaCAT](Getting-Started-Guide#downloading-and-running-antennacat) section.
 
 
 
 # Using AntennaCAT
 ---
 
+## New Project
+---
+
+## Settings and Licenses
+---
 
 
-
-
-# Design and Replication Studies
+# Designs and Replication Studies
 ---
 
 ## Using the Calculator
@@ -149,11 +162,7 @@ We deeply appreciate your interest in contributing to AntennaCAT. Right now we'r
 ## Using a Replication Study
 
 
-## Importing an Existing Script
-
-
-## Loading an Existing Project Path
-
+## Importing Existing Scripts
 
 
 
