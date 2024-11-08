@@ -10,7 +10,7 @@ Navigation
 
 ## [Documentation](Documentation)
 * [Official Releases](Documentation#official-releases)
-* [Electromagnetic Simulation Software Compatibility](Documentation#electromagnetic-simulation-software-compatibility)
+* [Electromagnetic Simulation Software Licenses](Documentation#electromagnetic-simulation-software-licenses)
 * [Quick Start Guide](Documentation#quick-start-guide)
 * [Downloading and Running AntennaCAT](Documentation#downloading-and-running-antennacat)
 * [Settings](Documentation#settings)
