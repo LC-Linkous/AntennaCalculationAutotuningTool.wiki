@@ -6,8 +6,7 @@ This is the primary documentation page for the AntennaCAT software suite. To kee
 **Table of Contents**
 * [What is AntennaCAT?](#what-is-antennacat)
 * [Official Releases](#official-releases)
-* [Electromagnetic Simulation Software Compatibility]()
-  * [Licenses]()
+* [Electromagnetic Simulation Software Licenses]()
 * [Quick Start Guide](#quick-start-guide)
 * [Downloading and Running AntennaCAT](#downloading-and-running-antennacat)
 * [Settings](#settings)
@@ -79,7 +78,7 @@ Table 2: A Summary of Features from Major Code Releases
 
 
 
-# Electromagnetic Simulation Software Compatibility 
+# Electromagnetic Simulation Software Licenses
 ---
 
 AntennaCAT takes a modular, template-based approach to script generation and software integration rather than using specific software APIs. This makes it compatible with several popular EM simulation software. AntennaCAT was developed with full Ansys HFSS integration, though other software was unit-tested and the template process mapped out to make integration faster. Refer to the [past release information](#past-releases) for supported EM simulation software integration.
