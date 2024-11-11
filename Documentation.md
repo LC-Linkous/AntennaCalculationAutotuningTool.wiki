@@ -25,7 +25,7 @@ This is the primary documentation page for the AntennaCAT software suite. To kee
 ---
 
 <p align="center">
- <img src="imgs/transparent-antennaCAT-logo.png" height="200" >
+ <img src="imgs/icons_and_logos/transparent-antennaCAT-logo.png" height="200" >
 </p>
 
 
@@ -90,7 +90,7 @@ Theoretically, AntennaCAT can be used with cluster licenses and on remote server
 "Quick start" on a GitHub project is a little like a "choose your own adventure" book. This section will link you to the appropriate section in one of the guides based on what you want to with the AntennaCAT software suite. 
 
 
-## **I want to Download and Run AntennaCAT **
+## **I want to Download and Run AntennaCAT**
 
 Easy enough! There's 3 things you need:
    * An IDE that runs Python
@@ -99,7 +99,7 @@ Easy enough! There's 3 things you need:
 
 If you're a professional at GitHub and everything Python, refer to the README for installing the requirements & the program entry point.
 
-If you're new at this or need a refresher, check out the following sections in the [Getting Started Guide](https://github.com/LC-Linkous/AntennaCalculationAutotuningTool/wiki/Getting-Started-Guide):
+If you're new at this or need a refresher, check out the following sections in the [Getting Started Guide](Getting-Started-Guide):
 * An IDE that runs Python
   * I don't know what an IDE is. 
     * [Start Here](Getting-Started-Guide#what-is-an-ide)
@@ -117,6 +117,11 @@ If you're new at this or need a refresher, check out the following sections in t
 
 
 ## **Contributing to AntennaCAT**
+
+<p align="center">
+ <img src="imgs/icons_and_logos/construction_icon.png" height="150" >
+</p>
+
 
 Under construction!
 

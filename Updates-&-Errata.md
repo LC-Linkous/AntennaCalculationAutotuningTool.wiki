@@ -9,6 +9,11 @@
 # Updates
 ---
 
+<p align="center">
+ <img src="imgs/icons_and_logos/construction_icon.png" height="150" >
+</p>
+
+
 The following subsections are organized such that the updates are in chronological order from the first, initial public release of the code.
 
 
@@ -30,5 +35,8 @@ There are no errata as of yet.
 ---
 
 
+<p align="center">
+ <img src="imgs/icons_and_logos/construction_icon.png" height="150" >
+</p>
 
 
