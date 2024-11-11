@@ -32,7 +32,7 @@ Before that, however, we're releasing documentation on how to get started, set u
 ---
 
 <p align="center">
- <img src="imgs/transparent-antennaCAT-logo.png" height="200" >
+ <img src="imgs/icons_and_logos/transparent-antennaCAT-logo.png" height="200" >
 </p>
 
 
@@ -81,7 +81,7 @@ If you're new to GitHub, coding (or just Python), or you just need a refresher, 
 ## Documentation
 
 <p align="center">
- <img src="imgs/documents_icon.png" height="150" >
+ <img src="imgs/icons_and_logos/documents_icon.png" height="150" >
 </p>
 
 
@@ -91,7 +91,7 @@ Full documentation starts on the [Documentation page](Documentation). This is th
 ## Guides and Tutorials
 
 <p align="center">
- <img src="imgs/documents_icon.png" height="150" >
+ <img src="imgs/icons_and_logos/guides_tutorials_icon.png" height="150" >
 </p>
 
 [Guides and Tutorials](Guides-and-Tutorials) have their own page! While mentioned in the documentation, these pages are intended to be supplemental resources for users to explore and experiment with on their own.
@@ -100,8 +100,10 @@ Full documentation starts on the [Documentation page](Documentation). This is th
 ## Blog Pages
 
 <p align="center">
- <img src="imgs/blog_icon.png" height="150" >
+ <img src="imgs/icons_and_logos/blog_icon.png" height="150" >
 </p>
+
+
 
 Under construction!
 
@@ -114,7 +116,7 @@ Check for the [#antennacat tag!](https://lc-linkous.github.io/tags/antennacat/)
 ## Video Tutorials and Examples
 
 <p align="center">
- <img src="imgs/video_tutorial_icon.png" height="150" >
+ <img src="imgs/icons_and_logos/video_tutorial_icon.png" height="150" >
 </p>
 
 Under construction!
@@ -127,7 +129,7 @@ Video tutorials and examples will be released after the first few code release u
 ---
 
 <p align="center">
- <img src="imgs/publications_icon.png" height="150" >
+ <img src="imgs/icons_and_logos/publications_icon.png" height="150" >
 </p>
 
 
