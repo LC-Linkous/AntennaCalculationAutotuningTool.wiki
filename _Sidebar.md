@@ -15,8 +15,11 @@ Navigation
 * [Downloading and Running AntennaCAT](Documentation#downloading-and-running-antennacat)
 * [Settings](Documentation#settings)
 * [Using AntennaCAT](Documentation#using-antennacat)
-* [Design and Replication Studies](Documentation#design-and-replication-studies)
-* [Optimizers](Documentation#optimizers)
+* [Associated Repositories](Documentation#associated-repositories)
+  * [Optimizers](Documentation#optimizers)
+* [Publications and Related Projects](Documentation#publications-and-related-projects)
+  * [Dissertation](Documentation#dissertation)
+  * [Other Publications](Documentation#other-publications)
 
 ## [Guides-and-Tutorials](Guides-and-Tutorials)
 * [Release Version Notes](Guides-and-Tutorials#release-version-notes)
