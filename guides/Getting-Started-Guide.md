@@ -80,19 +80,47 @@ There is no specific reason AntennaCAT is written in Python. AntennaCAT does not
 
 ## Working with Python
 
-Refer to your specific IDE for requirements to integrate Python. When working locally, typically you will need to download and install Python from the official website.
+Refer to your specific IDE for requirements to integrate Python. When working locally, typically you will need to download and install Python from the official website onto your local machine.
 
 The latest Python releases are [available from python.org](https://www.python.org/downloads/)
 
 AntennaCAT was developed with Python 3.9 and has not been tested with backwards compatibility.  
 
+For an example of how to download and setup Python in Visual Studio Code, refer to the [Visual Studio Code Setup Walk Through](Getting-Started-Guide#visual-studio-code-setup-walk-through) below.
+
 
 
 # Downloading and Running AntennaCAT
 ---
-## Downloading the Code Without an Account
 
-**Downloading Code as a Zip Folder**
+## Downloading AntennaCAT
+
+AntennaCAT can be downloaded locally either as a .zip folder, or cloning the repository with Git.
+
+If you do not have a GitHub account, or do not want to login, you can [start from here](Downloading Code as a Zip Folder)
+
+
+
+
+
+If you don't have a GitHub account, you can still download the code as a .zip folder and open it in your favorite IDE.
+* If you aren't sure what an IDE is, please refer to [this section in the Getting Started Guide](Getting-Started-Guide#what-is-an-ide).
+
+
+If you aren't sure how to set up an IDE with Python or install requirements, refer to our [Getting Started Guide](Getting-Started-Guide):
+* [Working with Python](Getting-Started-Guide#working-with-python)
+* An example for [setting up and configuring Visual Studio Code](Getting-Started-Guide#visual-studio-code-setup-walk-through)
+
+
+If you need help importing downloaded code into the IDE:
+* See the 'importing project code' in the [Download and Run AntennaCAT](Getting-Started-Guide#downloading-and-running-antennacat) section.
+
+
+
+
+### Downloading Code as a Zip Folder
+
+
 
 
 
@@ -105,16 +133,15 @@ AntennaCAT was developed with Python 3.9 and has not been tested with backwards 
 # Next Steps
 ---
 
-To experiment on your own, check out the following [Guides and Tutorials]():
-
-* [Design Guide]()
-  * [Internal Calculator]()
-  * [Replication Study]()
-  * [How to Import an Existing Script or Project]()
-* []()
-* []()
-
-
+To experiment on your own, check out the following [Guides and Tutorials](Guides-and-Tutorials):
+* [Settings Guide](AntennaCAT-Settings-Guide)
+* [Design Guide](AntennaCAT-Design-Guide)
+  * [Internal Calculator](Internal-Calculator)
+  * [Replication Study](Replication-Studies)
+  * [How to Import an Existing Script or Project](Import-and-Load)
+* [Simulation Guide](AntennaCAT-Simulation-Guide)
+* [Batch Data Collection Guide](hAntennaCAT-Batch-Data-Guide)
+* [Optimization Guide](AntennaCAT-Optimization-Guide)
 
 
 # Example Setup

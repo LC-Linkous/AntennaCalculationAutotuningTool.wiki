@@ -9,11 +9,11 @@ This is the primary documentation page for the AntennaCAT software suite. To kee
 * [Electromagnetic Simulation Software Licenses](Documentation)
 * [Quick Start Guide](Documentation#quick-start-guide)
 * [Downloading and Running AntennaCAT](Documentation#downloading-and-running-antennacat)
-* [Settings](Documentation#settings)
-* [Using AntennaCAT](Documentation#using-antennacat)
-* [Using AntennaCAT](Documentation)
-* [Design and Replication Studies](Documentation)
-* [Optimizers](Documentation)
+  * [Using AntennaCAT](Documentation#using-antennacat)
+  * [Running AntennaCAT]()
+  * [Selected Guides and Tutorials]()
+* [Associated Repositories](Documentation#associated-repositories)
+  * [Optimizers](Documentation#optimizers)
 * [Publications and Related Projects](Documentation#publications-and-related-projects)
   * [Dissertation](Documentation#dissertation)
   * [Other Publications](Documentation#other-publications)
@@ -146,41 +146,53 @@ If you aren't sure how to set up an IDE with Python or install requirements, ref
 If you need help importing downloaded code into the IDE:
 * See the 'importing project code' in the [Download and Run AntennaCAT](Getting-Started-Guide#downloading-and-running-antennacat) section.
 
+## Running AntennaCAT
+
+The simplified project structure is shown below.  Full file structure will be updated in the documentation for future collaboration efforts. 
+```python
+.
+├── AntennaCalculationAndAutotuning
+|
+├── .src                                # dir for source code of AntennaCAT
+│   │
+│   ├── ...                             # root of the project code.
+│   │
+│   └── main.py                         # main program file. The project entry point.
+|
+├── README.md                           # this README
+└── requirements.txt                    #project requirement minimum
+```
 
 
-# Using AntennaCAT
+
+AntennaCAT and derivatives should be run from main.py, either in an IDE or with the commmand 'python main.py' in a terminal. 
+
+While there are unit testing artifacts in some code files, entry at other points in the program will cause some features to not work. 
+
+It is recomended to run AntennaCAT in a virtual enviornment, but it is not a requirement. 
+
+
+## Selected Guides and Tutorials
+
+The following are a selection of 'getting started' guides from the [Guides and Tutorials](Guides-and-Tutorials) page:
+
+* [Settings Guide](AntennaCAT-Settings-Guide)
+* [Design Guide](AntennaCAT-Design-Guide)
+  * [Internal Calculator](Internal-Calculator)
+  * [Replication Study](Replication-Studies)
+  * [How to Import an Existing Script or Project](Import-and-Load)
+* [Simulation Guide](AntennaCAT-Simulation-Guide)
+* [Batch Data Collection Guide](hAntennaCAT-Batch-Data-Guide)
+* [Optimization Guide](AntennaCAT-Optimization-Guide)
+
+
+# Associated Repositories
 ---
 
-## New Project
----
+## Optimizers
 
-## Settings and Licenses
----
+All optimizers integrated in AntennaCAT have stand-alone versions avilable for testing. Additionally, the [Objective Function Test Suite](https://github.com/LC-Linkous/objective_function_suite) used to test these optimizers is now public. 
 
-
-# Designs and Replication Studies
----
-
-## Using the Calculator
-
-
-## Using a Replication Study
-
-
-## Importing Existing Scripts
-
-
-
-
-# Optimizers
----
-
-
-
-The [Objective Function Test Suite](https://github.com/LC-Linkous/objective_function_suite) is now public. A subset of these functions were used to collect data on optimizer performance. 
-
-
-**Stand-Alone Optimizers:**
 
 | Base Optimizer | Alternate Version | Quantum-Inspired Optimizer | Surrogate Model Version |
 | ------------- | ------------- | ------------- |------------- |

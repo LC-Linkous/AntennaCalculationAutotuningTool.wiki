@@ -1,6 +1,8 @@
 
+This is the main landing page for the AntennaCAT guides and tutorial collection. Refer to the Table of Contents below for current topics and reference materials.
+
+
 **Table of Contents**
-* [What's Included on this Page]()
 * [Release Version Notes]()
 * [Using Simulation Software with AntennaCAT](#using-simulation-software-with-antennacat)
   * [Compatible Software]()
@@ -15,12 +17,11 @@
 * [Video Tutorials](#video-tutorials)
 
 
-# What's Included on this Page
----
-
 
 # Release Version Notes
 ---
+
+Information on past and current versions of AntennaCAT are available on the [Documents page](/Documentation#official-releases).
 
 
 
