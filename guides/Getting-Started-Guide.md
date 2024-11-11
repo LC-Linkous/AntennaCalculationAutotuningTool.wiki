@@ -107,9 +107,10 @@ AntennaCAT was developed with Python 3.9 and has not been tested with backwards 
 
 To experiment on your own, check out the following [Guides and Tutorials]():
 
-* [Internal Calculator Guide]()
-* [Replication Study Guide]()
-* [How to Import an Existing Script or Project]()
+* [Design Guide]()
+  * [Internal Calculator]()
+  * [Replication Study]()
+  * [How to Import an Existing Script or Project]()
 * []()
 * []()
 
