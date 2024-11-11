@@ -2,7 +2,8 @@ This Getting Started Guide has details and examples to support getting started f
 
 
 **Table of Contents**
-* [GitHub](https://github.com/LC-Linkous/AntennaCalculationAutotuningTool/wiki/Getting-Started-Guide#github)
+* [System Compatibility](Getting-Started-Guide#system-compatibility)
+* [GitHub](Getting-Started-Guide#github)
   * [What is GitHub](Getting-Started-Guide#what-is-github)
   * [Do I Need An Account?](Getting-Started-Guide#do-i-need-an-account)
   * [Working with GitHub](Getting-Started-Guide#working-with-github)
@@ -12,10 +13,17 @@ This Getting Started Guide has details and examples to support getting started f
 * [Python](Getting-Started-Guide#python)
   * [Why Python?](Getting-Started-Guide#why-python)
   * [Working with Python](Getting-Started-Guide#working-with-python)
-* [Example Setup](Getting-Started-Guide#example-setup)
-  * [Visual Studio Code Setup Walk Through](Getting-Started-Guide#visual-studio-code-setup-walk-through)
 * [Downloading and Running AntennaCAT](Getting-Started-Guide#downloading-and-running-antennacat)
 * [Next Steps](Getting-Started-Guide#next-steps)
+* [Example Setup](Getting-Started-Guide#example-setup)
+  * [Visual Studio Code Setup Walk Through](Getting-Started-Guide#visual-studio-code-setup-walk-through)
+
+
+
+# System Compatibility 
+--- 
+
+AntennaCAT is currently only compatible with Windows OS. It has been tested with both Windows 10 and Windows 11. Earlier versions of Windows and Linux-based systems are likely incompatible with the current version of AntennaCAT. 
 
 
 
@@ -70,9 +78,41 @@ AntennaCAT was developed using Visual Studio Code, so that is the suggested IDE 
 There is no specific reason AntennaCAT is written in Python. AntennaCAT does not rely on any specific EM Simulation Software integration libraries. Currently AntennaCAT remains in Python out of convenience for the development. No major rewrites are planned for the immediate future. 
 
 
-
-
 ## Working with Python
+
+Refer to your specific IDE for requirements to integrate Python. When working locally, typically you will need to download and install Python from the official website.
+
+The latest Python releases are [available from python.org](https://www.python.org/downloads/)
+
+AntennaCAT was developed with Python 3.9 and has not been tested with backwards compatibility.  
+
+
+
+# Downloading and Running AntennaCAT
+---
+## Downloading the Code Without an Account
+
+**Downloading Code as a Zip Folder**
+
+
+
+
+**Cloning the Repository**
+(a.k.a downloading the code using Git)
+
+
+
+# Next Steps
+---
+
+To experiment on your own, check out the following [Guides and Tutorials]():
+
+* [Internal Calculator Guide]()
+* [Replication Study Guide]()
+* [How to Import an Existing Script or Project]()
+* []()
+* []()
+
 
 
 
@@ -82,9 +122,5 @@ There is no specific reason AntennaCAT is written in Python. AntennaCAT does not
 
 
 
-# Downloading and Running AntennaCAT
----
 
 
-# Next Steps
----
