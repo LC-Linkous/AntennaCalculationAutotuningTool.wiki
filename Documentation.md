@@ -197,7 +197,7 @@ The [Objective Function Test Suite](https://github.com/LC-Linkous/objective_func
 ---
 
 <p align="center">
- <img src="imgs/publications_icon.png" height="150" >
+ <img src="imgs/icons_and_logos/publications_icon.png" height="150" >
 </p>
 
 
