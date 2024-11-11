@@ -81,7 +81,7 @@ If you're new to GitHub, coding (or just Python), or you just need a refresher, 
 ## Documentation
 
 <p align="center">
- <img src="imgs/icons_and_logos/documents_icon.png" height="150" >
+ <img src="imgs/icons_and_logos/documents_icon.png" height="165" >
 </p>
 
 
