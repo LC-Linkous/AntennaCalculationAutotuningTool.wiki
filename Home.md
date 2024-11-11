@@ -16,6 +16,7 @@ Before that, however, we're releasing documentation on how to get started, set u
 **Table of Contents**
 * [What is AntennaCAT?](Home#what-is-antennacat)
 * [Code Releases](Home#code-releases)
+* [System Compatibility](Home#system-compatibility)
 * [Getting Started](Home#getting-started)
 * [Where Can I Find More Information?](Home#getting-started)
   * [Documentation](Home#documentation)
@@ -46,8 +47,16 @@ This documentation includes the basics for downloading and getting started with 
 
 # Code Releases
 ---
+
 AntennaCAT has appeared in several publications during its development, however it was not publicly available until V2024.0.
 Some features have been replaced, or removed, during the development process. Information regarding early development publications and code relesases are included in the [Documentation page Past Releases section](Documentation#past-releases)
+
+
+# System Compatibility 
+--- 
+
+AntennaCAT is currently only compatible with Windows OS. It has been tested with both Windows 10 and Windows 11. Earlier versions of Windows and Linux-based systems are likely incompatible with the current version of AntennaCAT. 
+
 
 
 # Getting Started
