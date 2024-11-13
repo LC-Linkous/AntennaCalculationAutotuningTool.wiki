@@ -102,7 +102,11 @@ Under construction!
 
 <br><br>
 ## New Project
+* [Creating a New Project](Create-New-Project)
 
+<br><br>
+## Load and Save Projects
+* [Loading and Saving Projects](Loading-and-Saving-Projects)
 
 <br><br>
 ## Settings
