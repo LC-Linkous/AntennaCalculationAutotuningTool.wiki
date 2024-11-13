@@ -134,13 +134,14 @@ If you need help importing downloaded code into the IDE:
 ---
 
 To experiment on your own, check out the following [Guides and Tutorials](Guides-and-Tutorials):
+* [Creating a New Project](Create-New-Project)
 * [Settings Guide](AntennaCAT-Settings-Guide)
 * [Design Guide](AntennaCAT-Design-Guide)
   * [Internal Calculator](Internal-Calculator)
   * [Replication Study](Replication-Studies)
   * [How to Import an Existing Script or Project](Import-and-Load)
 * [Simulation Guide](AntennaCAT-Simulation-Guide)
-* [Batch Data Collection Guide](hAntennaCAT-Batch-Data-Guide)
+* [Batch Data Collection Guide](AntennaCAT-Batch-Data-Guide)
 * [Optimization Guide](AntennaCAT-Optimization-Guide)
 
 
