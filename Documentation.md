@@ -165,7 +165,7 @@ The following are a selection of 'getting started' guides from the [Guides and T
   * [Replication Study](Replication-Studies)
   * [How to Import an Existing Script or Project](Import-and-Load)
 * [Simulation Guide](AntennaCAT-Simulation-Guide)
-* [Batch Data Collection Guide](hAntennaCAT-Batch-Data-Guide)
+* [Batch Data Collection Guide](AntennaCAT-Batch-Data-Guide)
 * [Optimization Guide](AntennaCAT-Optimization-Guide)
 
 # Associated Repositories
