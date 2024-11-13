@@ -31,17 +31,21 @@ Information on past and current versions of AntennaCAT are available on the [Doc
 --- 
 
 <br>
+
 ### **Compatible Software**
+
 Refer to the [official release notes](Documentation#official-releases) on the Documents page for the current integration progress. 
 
 <br><br>
 
 ### **EM Simulation Software Licenses** 
+
 AntennaCAT does NOT provide access or licenses to compatible EM simulation software suites. Licenses must be purchased by the user (or university, business, etc.)
 
 <br><br>
 
 ### **Server and Cluster Support**
+
 AntennaCAT may run on clusters or remote servers depending on your individual setup. However, there are two things that work against this:
 
 1. AntennaCAT is a GUI-based application, so it is not designed to run on a headless/terminal-based setup.
