@@ -86,27 +86,34 @@ It is recommended to run AntennaCAT in a virtual environment, but it is not a re
 
 
 # Using AntennaCAT
+---
 
-The following are a selection of 'getting started' guides from the [Guides and Tutorials](Guides-and-Tutorials) page:
+## New Project
 
+
+## Settings
 * [Settings Guide](AntennaCAT-Settings-Guide)
+
+## Design, Calculation, Replication
 * [Design Guide](AntennaCAT-Design-Guide)
   * [Internal Calculator](Internal-Calculator)
   * [Replication Study](Replication-Studies)
   * [How to Import an Existing Script or Project](Import-and-Load)
+
+## Import an Existing Script or Project
+  * [How to Import an Existing Script or Project](Import-and-Load)
+
+## Simulation Settings
+
 * [Simulation Guide](AntennaCAT-Simulation-Guide)
+
+## Batch Data Collection
+
+
 * [Batch Data Collection Guide](AntennaCAT-Batch-Data-Guide)
+
+## Optimization
 * [Optimization Guide](AntennaCAT-Optimization-Guide)
-
-
-
-
-
-
-## Designing with AntennaCAT
-
-## Using the Optimizers
-
 
 
 
@@ -118,6 +125,9 @@ The following are a selection of 'getting started' guides from the [Guides and T
 
 
 
+
+# Other References
+---
 
 
 
