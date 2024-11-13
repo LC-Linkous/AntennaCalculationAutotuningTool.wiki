@@ -15,8 +15,7 @@ This is the main landing page for the AntennaCAT guides and tutorial collection.
   * [Batch Data Collection](Guides-and-Tutorials#batch-data-collection)
   * [Optimization](Guides-and-Tutorials#optimization)
 * [Video Tutorials](Guides-and-Tutorials#video-tutorials)
-* [Other References]((Guides-and-Tutorials#other-references)
-
+* [Other References](Guides-and-Tutorials#other-references)
 
 
 
@@ -24,28 +23,33 @@ This is the main landing page for the AntennaCAT guides and tutorial collection.
 ---
 
 Information on past and current versions of AntennaCAT are available on the [Documents page](Documentation#official-releases).
-
+<br>
+<br>
 
 
 # Using Simulation Software with AntennaCAT
 --- 
 
-## Compatible Software
+<br>
+**Compatible Software*
 Refer to the [official release notes](Documentation#official-releases) on the Documents page for the current integration progress. 
 
-## EM Simulation Software Licenses 
+<br><br>
+
+**EM Simulation Software Licenses** 
 AntennaCAT does NOT provide access or licenses to compatible EM simulation software suites. Licenses must be purchased by the user (or university, business, etc.)
 
+<br><br>
 
-## Server and Cluster Support
-AntennaCAT might run on clusters or remote servers depending on your individual setup. However, there are two things that work against this:
+**Server and Cluster Support**
+AntennaCAT may run on clusters or remote servers depending on your individual setup. However, there are two things that work against this:
 
 1. AntennaCAT is a GUI-based application, so it is not designed to run on a headless/terminal-based setup.
 2. Some EM simulation software suites require specific licenses to be used for clusters, and AntennaCAT has not been tested nor designed for these.
 
-You are welcome to experiment, or add your own functionality to AntennaCAT, but these features are not currently supported or in development.
+You are welcome to experiment, or add your own functionality to AntennaCAT, but these features are not currently natively supported or in development.
 
-
+<br><br><br>
 
 # Downloading and Running AntennaCAT
 ---
@@ -86,50 +90,70 @@ While there are unit testing artifacts in some code files, entry at other points
 
 It is recommended to run AntennaCAT in a virtual environment, but it is not a requirement. 
 
+<br><br>
 
 # Using AntennaCAT
 ---
+<p align="center">
+ <img src="imgs/icons_and_logos/construction_icon.png" height="150" >
+</p>
 
+Under construction!
+
+
+<br><br>
 ## New Project
 
 
+<br><br>
 ## Settings
 * [Settings Guide](AntennaCAT-Settings-Guide)
 
+<br><br>
 ## Design, Calculation, Replication
 * [Design Guide](AntennaCAT-Design-Guide)
   * [Internal Calculator](Internal-Calculator)
   * [Replication Study](Replication-Studies)
   * [How to Import an Existing Script or Project](Import-and-Load)
 
+<br><br>
 ## Import an Existing Script or Project
   * [How to Import an Existing Script or Project](Import-and-Load)
 
+<br><br>
 ## Simulation Settings
 
 * [Simulation Guide](AntennaCAT-Simulation-Guide)
 
+<br><br>
 ## Batch Data Collection
 
 
 * [Batch Data Collection Guide](AntennaCAT-Batch-Data-Guide)
 
+<br><br>
 ## Optimization
 * [Optimization Guide](AntennaCAT-Optimization-Guide)
 
 
 
-
+<br><br><br>
 # Video Tutorials
 ---
 
+<p align="center">
+ <img src="imgs/icons_and_logos/construction_icon.png" height="150" >
+</p>
+
+Under construction!
+
+<br><br>
 
 
-
-
-
+<br><br>
 # Other References
 ---
 
+<br><br>
 
 
