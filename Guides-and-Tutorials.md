@@ -5,6 +5,7 @@ This is the main landing page for the AntennaCAT guides and tutorial collection.
 **Table of Contents**
 * [Release Version Notes](Guides-and-Tutorials#release-version-notes)
 * [Using Simulation Software with AntennaCAT](Guides-and-Tutorials#using-simulation-software-with-antennacat)
+* [Getting Started](Guides-and-Tutorials#getting-started)
 * [Downloading and Running AntennaCAT](Guides-and-Tutorials#downloading-and-running-antennacat)
 * [Using AntennaCAT](Guides-and-Tutorials#using-antennacat)
   * [New Project](Guides-and-Tutorials#new-project)
@@ -49,6 +50,14 @@ AntennaCAT may run on clusters or remote servers depending on your individual se
 You are welcome to experiment, or add your own functionality to AntennaCAT, but these features are not currently natively supported or in development.
 
 <br><br>
+
+
+# Getting Started
+
+Full instructions on how to [Download and Run AntennaCAT](Getting-Started-Guide#downloading-and-running-antennacat) are on the [Getting Started Guide](Getting-Started-Guide).
+
+For more specific guides and tutorials, refer to subsections on this page.
+
 
 # Downloading and Running AntennaCAT
 ---

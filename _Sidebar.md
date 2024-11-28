@@ -23,6 +23,7 @@ Navigation
 ## [Guides-and-Tutorials](Guides-and-Tutorials)
 * [Release Version Notes](Guides-and-Tutorials#release-version-notes)
 * [Using Simulation Software with AntennaCAT](Guides-and-Tutorials#using-simulation-software-with-antennacat)
+* [Getting Started](Guides-and-Tutorials#getting-started)
 * [Downloading and Running AntennaCAT](Guides-and-Tutorials#downloading-and-running-antennacat)
 * [Using AntennaCAT](Guides-and-Tutorials#using-antennacat)
   * [New Project](Guides-and-Tutorials#new-project)
