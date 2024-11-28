@@ -229,6 +229,7 @@ To experiment on your own, check out the following [Guides and Tutorials](Guides
 
 For additional information, view the official tutorial: https://code.visualstudio.com/docs/python/python-tutorial
 
+<br>
 
 ### Downloads
 
@@ -288,16 +289,17 @@ When the download is complete, navigate to the .exe and double click it to begin
 On the first screen, **select 'Add python.exe to PATH'** and then select 'Install Now'.
 
 <p align="center">
- <img src="imgs/guides_and_tutorials/vscode_setup/VS_code_4.PNG" height="150" >
+ <img src="imgs/guides_and_tutorials/vscode_setup/python_4.PNG" height="150" >
 </p>
 
 The setup and install may take a few minutes. 
 
 <p align="center">
- <img src="imgs/guides_and_tutorials/vscode_setup/VS_code_5.PNG" height="150" >
+ <img src="imgs/guides_and_tutorials/vscode_setup/python_5.PNG" height="150" >
 </p>
 
 
+<br>
 
 ### AntennaCAT
 
@@ -340,7 +342,7 @@ Select the icon of 2 pieces of paper on top of each other (the top left) to see 
 
 
 
-
+<br>
 
 ### Adding Python to Visual Studio Code
 
@@ -386,6 +388,7 @@ Click "Select Interpreter". A dropdown menu will open at the top. Select the Pyt
 
 
 
+<br>
 
 ### Setting up a Virtual Environment
 
@@ -428,7 +431,7 @@ Select the Python interpreter 3.12
 When prompted, select the requirement.txt file to automatically install the listed requirements. 
 
 <p align="center">
- <img src="imgs/guides_and_tutorials/vscode_setup/virtual_env_5.PNG" height="200" >
+ <img src="imgs/guides_and_tutorials/vscode_setup/virtual_env_5.PNG" height="150" >
 </p>
 
 
@@ -443,6 +446,9 @@ The virtual environment may take several minutes to setup. Be patient while this
 
 **If there is an error installing the requirements** automatically, then they can be installed manually. See [Installing Project Dependencies](Getting-Started-Guide#installing-project-dependencies)
 
+
+
+<br>
 
 ### Activating and Using a Virtual Environment
 
