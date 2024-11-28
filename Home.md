@@ -5,9 +5,11 @@ Current AntennaCAT Version: [2024.0](https://github.com/LC-Linkous/AntennaCalcul
 
 # What's New?
 --- 
-We're getting ready for the first code release! AntennaCAT V2024.0 will be posted to the main GitHub soon.
 
-Before that, however, we're releasing documentation on how to get started, set up, and use AntennaCAT
+AntennaCAT v 2024.0 is live!
+
+The Wiki updates are currently in progress, with more guides and tutorials released daily.
+
 
 --- 
 
