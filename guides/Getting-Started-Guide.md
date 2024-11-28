@@ -209,6 +209,14 @@ Hit 'ENTER' to start the dependency installations.
 
 ## Running AntennaCAT
 
+AntennaCAT and derivatives should be run from main.py, either in an IDE or with 'python main.py'. 
+
+While there are unit testing artifacts in some code files, entry at other points in the program will cause some features to not work. 
+
+It is recommended to run AntennaCAT in a virtual environment, but it is not a requirement. If running AntennaCAT in VSCode, open main.py and
+use the 'run' arrow at the top right of the IDE, and VSCode will use a configured virtual enviornment if it exists.
+
+
 # Next Steps
 ---
 
@@ -396,7 +404,8 @@ This is an optional step, but **strongly recommended**.
 
 A virtual environment will keep all of the downloaded libraries and requirements in one place while you work. This way, if you have multiple projects that need different Python versions or libraries, there are no conflicts between projects. Additionally, if you can delete the virtual environment without deleting the project if you have difficulties updating libraries.
 
-The control pallet is different from the search bar at the top of the VSCode IDE. 
+An official tutorial for setup is available at https://code.visualstudio.com/docs/python/environments, with the differences explained in detail. 
+
 
 To open the control pallet, click into the main.py file (any Python file will work), and press the CTRL + SHIFT + P keys at the same time.
 
@@ -448,16 +457,7 @@ The virtual environment may take several minutes to setup. Be patient while this
 
 
 
-<br>
-
-### Activating and Using a Virtual Environment
-
-
-
-
-
-
-
+After dependencies have been installed, AntennaCAT can be run as described in [downloading and running AntennaCAT](GEtting-Started-Guide#downloading-and-running-antennacat)
 
 
 
