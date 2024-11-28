@@ -70,9 +70,9 @@ You can contribute by:
 
 And with that, to get started ....
 
-If you're familiar with GitHub, Python, and have a favorite Python-supporting IDE, you can [download AntennaCAT from the main page](https://github.com/LC-Linkous/AntennaCalculationAutotuningTool) and use the README to get started. It is recommended to check out the [Documentation page](Documentation#quick-start-guide) for suggested Python versions and virtual environment settings.
+If you're familiar with GitHub, Python, and have a favorite Python-supporting IDE, you can [download AntennaCAT from the main page](https://github.com/LC-Linkous/AntennaCalculationAutotuningTool) and use the README to get started. It is recommended to check out the  [Quick StartGuide](Documentation#quick-start-guide) on the [Documentation Page](Documentation) for suggested Python versions and virtual environment settings.
 
-If you're new to GitHub, coding (or just Python), or you just need a refresher, start with the [Documentation page](Documentation#quick-start-guide), and then check out some of the detailed tutorials linked there. General tutorials and documentation are also [linked below](Home#where-can-i-find-more-information).
+If you're new to GitHub, coding (or just Python), or you just need a refresher, start with the [Documentation page](Documentation#quick-start-guide), and then check out some of the detailed tutorials linked there. General tutorials and documentation are also [linked below](Home#where-can-i-find-more-information). We also have a full [Getting Started Guide](Getting-Started-Guide) with a walk through of setting up everything from the IDE to running AntennaCAT. 
 
 
 # Where Can I Find More Information?

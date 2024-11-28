@@ -1,5 +1,8 @@
 This Getting Started Guide has details and examples to support getting started from scratch, so if you're an experienced programmer and GitHub guru you may want to start with the [Quick Start Guide section](Documentation#quick-start-guide) of the [Documentation page](Documentation).
 
+
+
+
 **Table of Contents**
 * [System Compatibility](Getting-Started-Guide#system-compatibility)
 * [GitHub](Getting-Started-Guide#github)
@@ -24,6 +27,9 @@ This Getting Started Guide has details and examples to support getting started f
 AntennaCAT is currently only compatible with Windows OS. It has been tested with both Windows 10 and Windows 11. Earlier versions of Windows and Linux-based systems are likely incompatible with the current version of AntennaCAT. 
 
 Some EM Simulation software may be compatible with non-Windows systems. AntennaCAT has not been tested with these software.
+
+
+
 
 # GitHub
 --- 
@@ -52,6 +58,11 @@ The following references are recommended for those that are interested in using 
 * [Cloning (copying) a Repository](https://docs.github.com/en/repositories/creating-and-managing-repositories/cloning-a-repository)
 * [Adding a File](https://docs.github.com/en/repositories/working-with-files/managing-files/adding-a-file-to-a-repository)
 
+
+
+
+
+
 # IDE
 ---
 
@@ -63,11 +74,15 @@ Additionally, most IDEs offer tools for build automation to simply compiling cod
 
 It is not necessary to use an IDE to run programs, but we suggest using VSCode for the AntennaCAT project as it is intended as a research & development tool
 
+
+
 # Choosing an IDE
 
 It is **extremely important** to match your IDE to your programming language. Some IDEs are designed for a single language, while others have multiple language plug-ins available. For instance, IntelliJ IDEA is Java-focused and PyCharm works with Python. 
 
 AntennaCAT was developed using Visual Studio Code, so that is the suggested IDE for this project. Other Python-supporting IDEs should be compatible without issue, but this has not been tested. 
+
+
 
 # Why Download an IDE and Python?
 
@@ -80,11 +95,17 @@ Python is a programming language, so it needs the Python interpreter installed o
 VSCode, as an IDE, is the environment where the code can be written, edited, and run. VSCode can handle many programming languages, but they aren't all included by default. So Python is required to run the code, while VSCode is a tool to make writing and managing the Python code easier and more efficient.
 
 
+
+
+
+
 # Python
 ---
 ## Why Python?
 
 There is no specific reason AntennaCAT is written in Python. AntennaCAT does not rely on any specific EM Simulation Software integration libraries. Currently AntennaCAT remains in Python out of convenience for the development. No major rewrites are planned for the immediate future. 
+
+
 
 ## Working with Python
 
@@ -97,21 +118,26 @@ AntennaCAT was developed with Python 3.9 and has not been tested with backwards 
 For an example of how to download and setup Python in Visual Studio Code, refer to the [Visual Studio Code Setup Walk Through](Getting-Started-Guide#visual-studio-code-setup-walk-through) below.
 
 
+
+
 # Downloading and Running AntennaCAT
 ---
 
 ## Downloading AntennaCAT
 
-AntennaCAT can be downloaded locally either as a .zip folder, or cloning the repository with Git.
+AntennaCAT can be downloaded locally either as a .zip folder, or cloning the repository with Git. 
 
-If you do not have a GitHub account, or do not want to login, you can [start from here](Downloading Code as a Zip Folder)
-
-If you don't have a GitHub account, you can still download the code as a .zip folder and open it in your favorite IDE.
+If you do not have a GitHub account, you can still download the code as a zip folder and open it in your favorite IDE.
 * If you aren't sure what an IDE is, please refer to [this section in the Getting Started Guide](Getting-Started-Guide#what-is-an-ide).
+* Otherwise, see  [Downloading Code as a Zip Folder](Getting-Started-Guide#downloading-code-as-a-zip-folder)
+
+
 
 If you aren't sure how to set up an IDE with Python or install requirements, refer to other sections in this [Getting Started Guide](Getting-Started-Guide):
 * [Working with Python](Getting-Started-Guide#working-with-python)
 * An example for [setting up and configuring Visual Studio Code](Getting-Started-Guide#visual-studio-code-setup-walk-through)
+
+
 
 If you need help importing downloaded code into the IDE:
 * See the 'importing project code' in the [Download and Run AntennaCAT](Getting-Started-Guide#downloading-and-running-antennacat) section.
@@ -124,8 +150,14 @@ If you need help importing downloaded code into the IDE:
 
 
 
-**Cloning the Repository**
-(a.k.a downloading the code using Git)
+### Cloning 
+
+Cloning is not covered in this guide due to the number of ways this can be accomplished. For more information on cloning refer to https://docs.github.com/en/repositories/creating-and-managing-repositories/cloning-a-repository 
+
+One method of streamlining this process is to install Git into VSCode and Clone the repository directly to the IDE. More information on this process can be found at https://code.visualstudio.com/docs/sourcecontrol/intro-to-git
+
+Following that method, AntennaCAT can be cloned from the main repository page. 
+
 
 
 ## Installing Project Dependencies 
@@ -144,20 +176,18 @@ A new Python terminal will open at the bottom of the screen. If dependencies hav
 To install, choose one of the following options.
 
 
+
 **Option 1:**
 
 Using the existing requirements.txt files.
 
 In the Python terminal, type:
 
-> pip install -r requirements.txt
+```python
+pip install -r requirements.txt
+```
 
 Hit 'ENTER' to start the dependency installations.
-
-<p align="center">
- <img src="imgs/guides_and_tutorials/vscode_setup/install_reqs_1.PNG" height="150" >
-</p>
-
 
 
 
@@ -168,9 +198,12 @@ Installing requirements manually using 'pip'
 
 In the Python terminal, type:
 
-> pip install wxPython, matplotlib, pandas, numpy, ezdxf, Pint, pcb-tools, pcb-tools-extension 
+```python
+pip install wxPython, matplotlib, pandas, numpy, ezdxf, Pint, pcb-tools, pcb-tools-extension 
+``` 
 
 Hit 'ENTER' to start the dependency installations.
+
 
 
 
@@ -221,13 +254,12 @@ The VSCode IDE can be downloaded from the main website at https://code.visualstu
 </p>
 
 
-<p align="center">
- <img src="imgs/guides_and_tutorials/vscode_setup/VS_code_2.PNG" height="150" >
-</p>
-
 Clicking "Download For Windows" will start the .exe download automatically. Go to the location of the .exe and double click to install it.
 
 When you open VSCode for the first time, you will be prompted for setup preferences, including cosmetic features.
+
+
+
 
 #### Python
 
@@ -259,15 +291,22 @@ On the first screen, **select 'Add python.exe to PATH'** and then select 'Instal
  <img src="imgs/guides_and_tutorials/vscode_setup/VS_code_4.PNG" height="150" >
 </p>
 
-The setup and install may take a few minutes. Be patient with it.
+The setup and install may take a few minutes. 
 
 <p align="center">
  <img src="imgs/guides_and_tutorials/vscode_setup/VS_code_5.PNG" height="150" >
 </p>
 
+
+
 ### AntennaCAT
 
-Download AntennaCAT as instructed in the [Downloading Code as a Zip Folder]() section.
+If you choose to [install Git and Clone AntennaCAT](Getting-Started-Guide#cloning), then skip to [Adding Python to Visual Studio Code](Getting-Started-Guide#adding-python-to-visual-studio-code)
+
+
+Otherwise, continue here by downloading AntennaCAT as instructed in the [Downloading Code as a Zip Folder](Getting-Started-Guide#downloading-code-as-a-zip-folder) section.
+
+
 
 
 ### Opening an Existing Project in Visual Studio Code
@@ -299,6 +338,10 @@ The opened project should look something like the above.
 
 Select the icon of 2 pieces of paper on top of each other (the top left) to see the sidebar on the left if it is not already shown. 
 
+
+
+
+
 ### Adding Python to Visual Studio Code
 
 This is a 2 step process. 
@@ -306,11 +349,13 @@ This is a 2 step process.
 First, add the Python Extension through the sidebar, and then select the Python interpreter. 
 
 
+
+
 **Selecting the Extension:**
 
 
 <p align="center">
- <img src="imgs/guides_and_tutorials/vscode_setup/VS_code_4.PNG" height="400" >
+ <img src="imgs/guides_and_tutorials/vscode_setup/VS_code_4.PNG" height="300" >
 </p>
 
 
@@ -319,6 +364,8 @@ Select the icon of 4 blocks on the left side (5th down) to open the Extensions m
 Type in 'Python' at the top, and select the Microsoft official Python extension. This will open a page in the IDE with a description of the Extension. Select 'Install'.
 
 This process may take a few minutes.
+
+
 
 
 **Selecting the Interpreter:**
@@ -333,8 +380,10 @@ When the Extension is installed, then navigate back to the AntennaCAT files (the
 Click "Select Interpreter". A dropdown menu will open at the top. Select the Python Interpreter. Note that there are two versions that appear in this example, we are using 3.12
 
 <p align="center">
- <img src="imgs/guides_and_tutorials/vscode_setup/AntennaCAT_open_3.PNG" height="400" >
+ <img src="imgs/guides_and_tutorials/vscode_setup/AntennaCAT_open_3.PNG" height="300" >
 </p>
+
+
 
 
 
@@ -366,27 +415,27 @@ Type in "create environment" and select "Python: Create Environment"
 Select "Venv" for the virtual environment
 
 <p align="center">
- <img src="imgs/guides_and_tutorials/vscode_setup/virtual_env_3.PNG" height="400" >
+ <img src="imgs/guides_and_tutorials/vscode_setup/virtual_env_3.PNG" height="200" >
 </p>
 
 
 Select the Python interpreter 3.12
 
 <p align="center">
- <img src="imgs/guides_and_tutorials/vscode_setup/virtual_env_4.PNG" height="400" >
+ <img src="imgs/guides_and_tutorials/vscode_setup/virtual_env_4.PNG" height="200" >
 </p>
 
 When prompted, select the requirement.txt file to automatically install the listed requirements. 
 
 <p align="center">
- <img src="imgs/guides_and_tutorials/vscode_setup/virtual_env_5.PNG" height="400" >
+ <img src="imgs/guides_and_tutorials/vscode_setup/virtual_env_5.PNG" height="200" >
 </p>
 
 
 You may be prompted to select the 'venv' virtual environment python interpreter after this process. Select this and follow any prompts. Some systems detect this automatically. When using the virtual environment, you want to use the 'venv' interpreter option. Otherwise, the interpreter selected in the previous subsection is fine.
 
 <p align="center">
- <img src="imgs/guides_and_tutorials/vscode_setup/virtual_env_6.PNG" height="400" >
+ <img src="imgs/guides_and_tutorials/vscode_setup/virtual_env_6.PNG" height="100" >
 </p>
 
 The virtual environment may take several minutes to setup. Be patient while this process completes. 
