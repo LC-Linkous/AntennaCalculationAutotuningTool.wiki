@@ -146,6 +146,23 @@ If you need help importing downloaded code into the IDE:
 
 ### Downloading Code as a Zip Folder
 
+Code can de downloaded directly from the main repository page without a GitHub account.
+
+Locate the green button that says 'Code' above the list of repository files, at the right. 
+
+
+<p align="center">
+ <img src="imgs/guides_and_tutorials/vscode_setup/download_git_1.PNG" height="50" >
+</p>
+
+
+Click the 'Code' button, and the following menu will appear. Click 'Dowload ZIP' and the download will begin. 
+
+
+<p align="center">
+ <img src="imgs/guides_and_tutorials/vscode_setup/download_git_zip_1.PNG" height="150" >
+</p>
+
 
 
 
@@ -156,7 +173,14 @@ Cloning is not covered in this guide due to the number of ways this can be accom
 
 One method of streamlining this process is to install Git into VSCode and Clone the repository directly to the IDE. More information on this process can be found at https://code.visualstudio.com/docs/sourcecontrol/intro-to-git
 
-Following that method, AntennaCAT can be cloned from the main repository page. 
+Following that method, AntennaCAT can be cloned from the main repository page using the web URL. 
+
+
+<p align="center">
+ <img src="imgs/guides_and_tutorials/vscode_setup/download_git_clone_1.PNG" height="150" >
+</p>
+
+
 
 
 
