@@ -26,11 +26,29 @@ Version: 2024.0
 ### 2024
 
 **November**
-* Minor changes to optimizers with the change form Python 3.9 to Python 3.12
+* Minor changes to optimizers with the change from Python 3.9 to Python 3.12
 * Update to the AntennaCalculator because of pcb-tools-extension library issue
-* Update to cat swarm repo to refelct the state machine changes
+  * See the [AntennaCalculator README](https://github.com/LC-Linkous/AntennaCalculator) for details
+* Update to cat swarm repo to reflect the state machine changes
+  * See the [Cat Swarm Python repo](https://github.com/LC-Linkous/cat_swarm_python) for details 
 * Re-release of the quantum inspired optimizers with the cosmetic UI updates
+  
+**December**
+* README updates for optimizers, supporting repos
+* Wiki updates + documentation updates for HOWTO guides
+  * [Documentation](https://github.com/LC-Linkous/AntennaCalculationAutotuningTool/wiki/Documentation)
+  * [Guides and Tutorials](https://github.com/LC-Linkous/AntennaCalculationAutotuningTool/wiki/Guides-and-Tutorials)
+  * [Getting Started Guide](https://github.com/LC-Linkous/AntennaCalculationAutotuningTool/wiki/Getting-Started-Guide)
+  * Image path updates for wiki to remove external image links
+* Optimizer updates:
+  * Bayesian optimizer has been updated with more detailed feedback for surrogate model errors/setup
+  * Indexing with the generation counter for the chicken swarm optimizers now matches across all repositories (typo fixed)
+  * Several variations to optimizers are being added to unit testing repos, but are NOT integrated into AntennaCAT yet
 
+
+### 2025
+
+**January**
 
 
 
