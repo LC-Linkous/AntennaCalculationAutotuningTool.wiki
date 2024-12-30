@@ -152,7 +152,7 @@ Locate the green button that says 'Code' above the list of repository files, at 
 
 
 <p align="center">
- <img src="imgs/guides_and_tutorials/vscode_setup/download_git_1.PNG" height="50" >
+ <img src="imgs/guides_and_tutorials/github/download_git_1.PNG" height="50" >
 </p>
 
 
@@ -160,7 +160,7 @@ Click the 'Code' button, and the following menu will appear. Click 'Dowload ZIP'
 
 
 <p align="center">
- <img src="imgs/guides_and_tutorials/vscode_setup/download_git_zip_1.PNG" height="150" >
+ <img src="imgs/guides_and_tutorials/github/download_git_zip_1.PNG" height="150" >
 </p>
 
 
@@ -177,7 +177,7 @@ Following that method, AntennaCAT can be cloned from the main repository page us
 
 
 <p align="center">
- <img src="imgs/guides_and_tutorials/vscode_setup/download_git_clone_1.PNG" height="150" >
+ <img src="imgs/guides_and_tutorials/github/download_git_clone_1.PNG" height="150" >
 </p>
 
 
@@ -237,8 +237,13 @@ AntennaCAT and derivatives should be run from main.py, either in an IDE or with 
 
 While there are unit testing artifacts in some code files, entry at other points in the program will cause some features to not work. 
 
-It is recommended to run AntennaCAT in a virtual environment, but it is not a requirement. If running AntennaCAT in VSCode, open main.py and
-use the 'run' arrow at the top right of the IDE, and VSCode will use a configured virtual enviornment if it exists.
+It is recommended to run AntennaCAT in a virtual environment, but it is not a requirement. If running AntennaCAT in VSCode, open the main.py file and use the 'run' arrow at the top right of the IDE, and VSCode will use a configured virtual enviornment if it exists.
+
+<p align="center">
+ <img src="imgs/guides_and_tutorials/vscode_setup/VS_code_5.PNG" height="200" >
+</p>
+
+
 
 
 # Next Steps
@@ -301,7 +306,7 @@ The latest versions of Python can be found at: https://www.python.org/downloads/
 This example uses Python 3.12. We do NOT guarantee that AntennaCAT is compatible with versions earlier than 3.9 or later than 3.12.
 
 <p align="center">
- <img src="imgs/guides_and_tutorials/vscode_setup/python_2.PNG" height="150" >
+ <img src="imgs/guides_and_tutorials/vscode_setup/python_2.PNG" height="200" >
 </p>
 
 Click the most recent version of Python that begins with 3.12
@@ -311,7 +316,7 @@ At the time of writing, this version was used: https://www.python.org/downloads/
 You will be re-directed to an update page specific to that version. Scroll down to the files:
 
 <p align="center">
- <img src="imgs/guides_and_tutorials/vscode_setup/python_3.PNG" height="150" >
+ <img src="imgs/guides_and_tutorials/vscode_setup/python_3.PNG" height="200" >
 </p>
 
 Select the Python installer (likely "Windows installer (64-bit)).
@@ -321,13 +326,13 @@ When the download is complete, navigate to the .exe and double click it to begin
 On the first screen, **select 'Add python.exe to PATH'** and then select 'Install Now'.
 
 <p align="center">
- <img src="imgs/guides_and_tutorials/vscode_setup/python_4.PNG" height="150" >
+ <img src="imgs/guides_and_tutorials/vscode_setup/python_4.PNG" height="180" >
 </p>
 
 The setup and install may take a few minutes. 
 
 <p align="center">
- <img src="imgs/guides_and_tutorials/vscode_setup/python_5.PNG" height="150" >
+ <img src="imgs/guides_and_tutorials/vscode_setup/python_5.PNG" height="180" >
 </p>
 
 
@@ -474,14 +479,14 @@ You may be prompted to select the 'venv' virtual environment python interpreter 
  <img src="imgs/guides_and_tutorials/vscode_setup/virtual_env_6.PNG" height="100" >
 </p>
 
-The virtual environment may take several minutes to setup. Be patient while this process completes. 
+The virtual environment may take several minutes to setup. This is normal. The program cannot be run until the virtual environment has been setup.
 
 
 **If there is an error installing the requirements** automatically, then they can be installed manually. See [Installing Project Dependencies](Getting-Started-Guide#installing-project-dependencies)
 
 
 
-After dependencies have been installed, AntennaCAT can be run as described in [downloading and running AntennaCAT](GEtting-Started-Guide#downloading-and-running-antennacat)
+After dependencies have been installed, AntennaCAT can be run as described in [downloading and running AntennaCAT](Getting-Started-Guide#downloading-and-running-antennacat) under [Running AntennaCAT](https://github.com/LC-Linkous/AntennaCalculationAutotuningTool/wiki/GEtting-Started-Guide#running-antennacat)
 
 
 
