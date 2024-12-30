@@ -160,7 +160,7 @@ Click the 'Code' button, and the following menu will appear. Click 'Dowload ZIP'
 
 
 <p align="center">
- <img src="imgs/guides_and_tutorials/github/download_git_zip_1.PNG" height="150" >
+ <img src="imgs/guides_and_tutorials/github/download_git_zip_1.PNG" height="200" >
 </p>
 
 
@@ -177,7 +177,7 @@ Following that method, AntennaCAT can be cloned from the main repository page us
 
 
 <p align="center">
- <img src="imgs/guides_and_tutorials/github/download_git_clone_1.PNG" height="150" >
+ <img src="imgs/guides_and_tutorials/github/download_git_clone_1.PNG" height="200" >
 </p>
 
 
@@ -240,7 +240,7 @@ While there are unit testing artifacts in some code files, entry at other points
 It is recommended to run AntennaCAT in a virtual environment, but it is not a requirement. If running AntennaCAT in VSCode, open the main.py file and use the 'run' arrow at the top right of the IDE, and VSCode will use a configured virtual enviornment if it exists.
 
 <p align="center">
- <img src="imgs/guides_and_tutorials/vscode_setup/VS_code_5.PNG" height="200" >
+ <img src="imgs/guides_and_tutorials/vscode_setup/VS_code_5_1.PNG" height="200" >
 </p>
 
 
