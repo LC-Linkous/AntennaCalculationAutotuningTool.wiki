@@ -60,8 +60,9 @@ Table 2: A Summary of Features from Major Code Releases
 | Version | Documentation Reference |     Major Features        | 
 |---------|-------------------------|---------------------------|
 |  2024.0 | Features from 2022, 2023| <ul><li>Ansys HFSS integration</li><li>Design: Calculator and a subset of the replication studies</li><li>Simulation: Full HFSS integration</li><li>Batch: Full batch data collection</li><li>Optimizer: Full optimizer integration, does NOT include the hyperparameter prediction "help me choose"</li><li> NOTE: for V2024.0 there is limited save/open file compatibility and limited "help me choose" optimizer ML integration because we're doing several quick roll outs. It would take longer to remove features from the current versions of these to make them compatible with old AntennaCAT versions than to do the actual staggered-update roll outs. </li> |
-|  2024.1/2025.0  |      |           |
-
+|  2024.1 |  Features from 2023, UI cleanup, debug removal     |  <ul> <li>Primarily UI cleanup, debug print statement removal, addressing some interface bugs with different Windows systems</li>  |
+|  2024.2 |      |   <ul> <li>Added another Chicken Swarm Optimizer. Preparation for fully implemented save utility</li>          |
+|  2025.0 |      |           |
 
 
 
