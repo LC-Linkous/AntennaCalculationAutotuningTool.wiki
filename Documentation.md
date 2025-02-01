@@ -64,7 +64,33 @@ Table 2: A Summary of Features from Major Code Releases
 |  2024.2 | --   |   <ul> <li>Added another [Chicken Swarm Optimizer](https://github.com/LC-Linkous/chicken_swarm_python/tree/improved_chicken_swarm). Preparation for fully implemented save utility. Major documentation updates. </li>          |
 |  2025.0 |      |           |
 |  2025.1 |      |           |
-|  2025.3 |      |           |
+|  2025.2 |      |           |
+
+
+## Optimizer Compatibility 
+
+This section contains a brief summary of known compatibility between AntennaCAT and tested EM Simulation Software.
+
+
+As of Jan. 2025, AntennaCAT is fully compatible with Ansys HFSS, and has been tested with Feko and CST. The replication studies are complete, and much of the analysis functionality exists. However, Feko and CST have not been tested fully with the optimizer set or surrogate modeling. As this is a core feature of AntennaCAT, the Feko and CST integration will not be released until testing has finished.
+
+
+
+Table 3: A Summary of EM Simulation Compatibility  from Major Code Releases
+| AntennaCAT Version |     HFSS     |     Feko      |     CST    |
+|--------------------|--------------|---------------|------------|
+|  2024.0            |  2022,2023   |    2022.1*    |    2022*   |
+|  2025.0            |  2022-2024   |    2022.1*    |    2022*   |
+|  2025.2            |  2022-2024   |    2022.1*    |    2022*   |
+
+
+*The 2022 versions of Feko and CST EM Simulation software suites were used for development of the current scripting templates for those software. Final pre-release testing will be done on the most recent release of the software versions at the time of the AntennaCAT update. 
+
+<br>
+
+AntennaCAT publications previous to 2024 also mention COMSOL and Empire. Integration with these optimizers are still under development, and will be released after the Feko and CST updates. This decision was made in order to streamline the development and versioning process.
+
+
 
 
 # Electromagnetic Simulation Software Licenses
