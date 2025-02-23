@@ -82,10 +82,10 @@ This design is based on those mentioned : C. A. Balanis, Antenna Theory: Analysi
 </p>
 | Parameter |  Default Value |   Usage      |
 |-----------|----------------|--------------|
-| Conductor Material |   copper   | Conductor material selected from internal library     |
-| Wire Radius       |  .15 mm    |  The radius of the wire    |
+| Conductor Material  |   copper   | Conductor material selected from internal library  |
+| Wire Radius         |  .15 mm    |  The radius of the wire  |
 | Ground plane Radius |  75 mm     |  The radius of the ground plane. Conductive material only, no substrate    |
-| Feed Gap          |  1.5 mm    |  The space between the wire and the ground plane    |
+| Feed Gap            |  1.5 mm    |  The space between the wire and the ground plane    |
 
 
 
