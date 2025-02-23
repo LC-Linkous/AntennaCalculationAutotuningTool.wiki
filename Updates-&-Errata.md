@@ -48,8 +48,16 @@ Version: 2024.0
 
 ### 2025
 
-**January**
-
+**January & February**
+* Links, supporting repos, and image editing for GUI features
+* Wiki updates + documentation updates for HOWTO guides
+  * [Documentation](https://github.com/LC-Linkous/AntennaCalculationAutotuningTool/wiki/Documentation)
+  * [Guides and Tutorials](https://github.com/LC-Linkous/AntennaCalculationAutotuningTool/wiki/Guides-and-Tutorials)
+  * [Getting Started Guide](https://github.com/LC-Linkous/AntennaCalculationAutotuningTool/wiki/Getting-Started-Guide)
+  * Image path updates for wiki to remove external image links
+* Optimizer updates:
+  * Spell check for internal version and supporting repos
+  * Added a second chicken swarm optimizer. So now there is the original chicken swarm and the 2015 improved chicken swarm
 
 
 # Errata
