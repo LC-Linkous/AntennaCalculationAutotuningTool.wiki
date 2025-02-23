@@ -41,8 +41,8 @@ Three of the replication studies compliment the internal calculator.
 | Conductor Material |   copper     | Conductor material selected from internal library     |
 | Substrate Material |  FR4_epoxy   | Substrate material selected from internal library     |
 | Substrate Height   |  1.6 mm      | Physical height or thickness of substrate     |
-| Substrate Length  |  35 mm        |Total substrate length      |
-| Substrate Width   |  35 mm        | Total substrate width|
+| Substrate Length  |  80 mm        |Total substrate length      |
+| Substrate Width   |  100 mm        | Total substrate width|
 | Dielectric Constant  | 4.4        | Updated by Substrate Material drop down menu, not used for calculation   |
 | Length            |  29.44 mm     | Length of patch conductor     |
 | Width             |  38.04 mm     | Width of patch conductor   |
@@ -84,8 +84,10 @@ This design is based on those mentioned : C. A. Balanis, Antenna Theory: Analysi
 |-----------|----------------|--------------|
 | Conductor Material |   copper   | Conductor material selected from internal library     |
 | Wire Radius       |  .15 mm    |  The radius of the wire    |
-| Ground plane Radius|  75 mm     |  The radius of the ground plane. Conductive material only, no substrate    |
+| Ground plane Radius |  75 mm     |  The radius of the ground plane. Conductive material only, no substrate    |
 | Feed Gap          |  1.5 mm    |  The space between the wire and the ground plane    |
+
+
 
 **Publication Reference:**
 This design is based on those mentioned : C. A. Balanis, Antenna Theory: Analysis and Design. Hoboken, NJ: Wiley, 2016. 
@@ -202,7 +204,7 @@ This design is based on the equations from: C. A. Balanis, Antenna Theory: Analy
 | Substrate Height   |  1.6 mm    | Physical height or thickness of substrate     |
 | Substrate Length   |  100 mm    | Total substrate length     |
 | Substrate Width    |  150 mm    | Total substrate width  |
-| Feed Width         |  30 mm     | Width of the feed strip     |
+| Feed Width         |  3 mm     | Width of the feed strip     |
 | Gap Distance       |  2.582 mm  | Gap between the two halves of bowtie     |
 | Width              |  46.875 mm | Width of one half of conductor (one triangle)     |
 | Length             |  31.25 mm  | Length of one half conductor (one triangle)     |
@@ -227,6 +229,7 @@ This design is based on those mentioned : C. A. Balanis, Antenna Theory: Analysi
 | Substrate Width    |  150 mm    | Total substrate width, centered at origin     |
 | Initial Width      |  10 mm  | The width of the first segment from the feed     |
 | Initial Length     |  10 mm  | The length of the first segment from the feed     |
+| Strip Width            |  2 mm  | strip width of the arms of the spiral    |
 | Spacing            |  4.5 mm  | space between the arms     |
 | Feed X             |  0 mm      |  offset from origin    |
 | Feed Y             |  0 mm      |  offset from origin    |
