@@ -233,7 +233,7 @@ Hit 'ENTER' to start the dependency installations.
 
 ## Running AntennaCAT
 
-AntennaCAT and derivatives should be run from main.py, either in an IDE or with 'python main.py'. 
+AntennaCAT and derivatives should be run from main.py, either in an IDE or with 'python main.py'. This program does not currently run as an independent .exe file, though that is planned for a mid-2025 release. 
 
 While there are unit testing artifacts in some code files, entry at other points in the program will cause some features to not work. 
 
@@ -242,6 +242,7 @@ It is recommended to run AntennaCAT in a virtual environment, but it is not a re
 <p align="center">
  <img src="imgs/guides_and_tutorials/vscode_setup/VS_code_5_1.PNG" height="200" >
 </p>
+
 
 
 
