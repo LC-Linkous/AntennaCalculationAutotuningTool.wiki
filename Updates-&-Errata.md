@@ -44,20 +44,33 @@ Version: 2024.0
   * Bayesian optimizer has been updated with more detailed feedback for surrogate model errors/setup
   * Indexing with the generation counter for the chicken swarm optimizers now matches across all repositories (typo fixed)
   * Several variations to optimizers are being added to unit testing repos, but are NOT integrated into AntennaCAT yet
-
+* Ended on verision 2024.2
 
 ### 2025
 
 **January & February**
-* Links, supporting repos, and image editing for GUI features
-* Wiki updates + documentation updates for HOWTO guides
+* 2024.2 -> 2025.0
+* Links, supporting repos, and image editing for GUI features.
+* Wiki updates + documentation updates for HOWTO guides, general info
+  * [Home](https://github.com/LC-Linkous/AntennaCalculationAutotuningTool/wiki)
   * [Documentation](https://github.com/LC-Linkous/AntennaCalculationAutotuningTool/wiki/Documentation)
   * [Guides and Tutorials](https://github.com/LC-Linkous/AntennaCalculationAutotuningTool/wiki/Guides-and-Tutorials)
   * [Getting Started Guide](https://github.com/LC-Linkous/AntennaCalculationAutotuningTool/wiki/Getting-Started-Guide)
+  * [Replication Studies](https://github.com/LC-Linkous/AntennaCalculationAutotuningTool/wiki/Replication-Studies)
+
   * Image path updates for wiki to remove external image links
 * Optimizer updates:
   * Spell check for internal version and supporting repos
   * Added a second chicken swarm optimizer. So now there is the original chicken swarm and the 2015 improved chicken swarm
+  * Surrogate model integration into public AntennaCAT repo
+  * Optimizer arg pass reformat to match recent lit updates
+* GUI:
+  * Added scroll bar for replication study windows to prevent issue where boxes/replicate button are not visible on some systems
+  * Updated draw library for more complex geometry bend/shape/scale options in-progress and integration starting
+  * Save functionality updates in progress, but will be released in full when surrogate models are reintegrated
+    * Updated JSON format being used to be more update friendly with feature integration and optimizer additions
+* Replication studies
+  * Replciation study set of 12 designs released in 2025.0
 
 
 # Errata
