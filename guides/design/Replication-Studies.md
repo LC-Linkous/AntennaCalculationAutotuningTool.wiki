@@ -22,7 +22,8 @@ Replication studies are a core component of AntennaCAT! This page is an overview
 * [Double-sided](Replication-Studies#double-sided)
   * [Double Sided Bowtie](Replication-Studies#double-sided-bowtie)
 
-https://github.com/LC-Linkous/AntennaCalculationAutotuningTool-private-dev/wiki/Format-test-replication-page#double-sided-bowtie
+
+
 
 ## Calculation and Replication
 Three of the replication studies compliment the internal calculator. 
@@ -30,7 +31,7 @@ Three of the replication studies compliment the internal calculator.
 ### Rectangular Patch
 
 <p align="center">
- <img src="imgs/topologies/rep_rectangular_patch.png" height="150" >
+ <img src="imgs/topologies/rep_rectangular_patch.png" height="300" >
 </p>
 
 
@@ -59,9 +60,8 @@ This design is based on those mentioned : C. A. Balanis, Antenna Theory: Analysi
 ### Half Wave Dipole
 
 <p align="center">
- <img src="imgs/topologies/rep_dipole.png" height="150" >
+ <img src="imgs/topologies/rep_dipole.png" height="300" >
 </p>
-
 
 | Parameter |  Default Value |   Usage      |
 |-----------|----------------|--------------|
@@ -78,9 +78,8 @@ This design is based on those mentioned : C. A. Balanis, Antenna Theory: Analysi
 ### Quarter Wave Monopole
 
 <p align="center">
- <img src="imgs/icons_and_logos/construction_icon.png" height="150" >
+ <img src="imgs/topologies/rep_monopole.png" height="300" >
 </p>
-
 | Parameter |  Default Value |   Usage      |
 |-----------|----------------|--------------|
 | Conductor Material |   copper   | Conductor material selected from internal library     |
@@ -99,7 +98,7 @@ This design is based on those mentioned : C. A. Balanis, Antenna Theory: Analysi
 ### E
 
 <p align="center">
- <img src="imgs/icons_and_logos/construction_icon.png" height="150" >
+ <img src="imgs/topologies/rep_e.png" height="300" >
 </p>
 
 | Parameter |  Default Value |   Usage      |
@@ -125,9 +124,8 @@ This design is based on those mentioned : C. A. Balanis, Antenna Theory: Analysi
 ### Slotted Rectangular Patch
 
 <p align="center">
- <img src="imgs/icons_and_logos/construction_icon.png" height="150" >
+ <img src="imgs/topologies/rep_slotted_patch.png" height="300" >
 </p>
-
 
 | Parameter |  Default Value |   Usage      |
 |-----------|----------------|--------------|
@@ -155,9 +153,8 @@ This design is based on those mentioned : C. A. Balanis, Antenna Theory: Analysi
 ### Dual Band Serpentine
 
 <p align="center">
- <img src="imgs/icons_and_logos/construction_icon.png" height="150" >
+ <img src="imgs/topologies/repdb_serpentine.png" height="300" >
 </p>
-
 
 | Parameter |  Default Value |   Usage      |
 |-----------|----------------|--------------|
@@ -194,9 +191,8 @@ This design is based on those mentioned : C. A. Balanis, Antenna Theory: Analysi
 ### Planar Bowtie
 
 <p align="center">
- <img src="imgs/icons_and_logos/construction_icon.png" height="150" >
+ <img src="imgs/topologies/rep_planar_bowtie.png" height="300" >
 </p>
-
 This design is based on the equations from: C. A. Balanis, Antenna Theory: Analysis and Design. Hoboken, NJ: Wiley, 2016. 
 
 | Variable  |  Default Value |   Usage      |
@@ -219,7 +215,7 @@ This design is based on those mentioned : C. A. Balanis, Antenna Theory: Analysi
 ### Two Arm Square Spiral
 
 <p align="center">
- <img src="imgs/icons_and_logos/construction_icon.png" height="150" >
+ <img src="imgs/topologies/rep_two_arm_square_spiral.png" height="300" >
 </p>
 
 | Variable  |  Default Value |   Usage      |
@@ -245,7 +241,7 @@ This design is based on those mentioned : C. A. Balanis, Antenna Theory: Analysi
 ### Coplanar Keyhole
 
 <p align="center">
- <img src="imgs/icons_and_logos/construction_icon.png" height="150" >
+ <img src="imgs/topologies/rep_coplanar_keyhole.png" height="300" >
 </p>
 
 | Variable  |  Default Value |   Usage      |
@@ -270,9 +266,8 @@ This design is based on those mentioned : C. A. Balanis, Antenna Theory: Analysi
 ### Circular Loop
 
 <p align="center">
- <img src="imgs/icons_and_logos/construction_icon.png" height="150" >
+ <img src="imgs/topologies/rep_circular_loop.png" height="300" >
 </p>
-
 
 | Variable  |  Default Value |   Usage      |
 |-----------|----------------|--------------|
@@ -297,7 +292,7 @@ This design is based on those mentioned : C. A. Balanis, Antenna Theory: Analysi
 ### Square Loop
 
 <p align="center">
- <img src="imgs/icons_and_logos/construction_icon.png" height="150" >
+ <img src="imgs/topologies/rep_square_loop.png" height="300" >
 </p>
 
 
@@ -324,7 +319,7 @@ This design is based on those mentioned : C. A. Balanis, Antenna Theory: Analysi
 ### Double Sided Bowtie
 
 <p align="center">
- <img src="imgs/icons_and_logos/construction_icon.png" height="150" >
+ <img src="imgs/topologies/rep_double_sided_bowtie.png" height="300" >
 </p>
 
 | Parameter |  Default Value |   Usage      |
