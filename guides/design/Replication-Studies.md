@@ -153,7 +153,7 @@ This design is based on those mentioned : C. A. Balanis, Antenna Theory: Analysi
 ### Dual Band Serpentine
 
 <p align="center">
- <img src="imgs/topologies/repdb_serpentine.png" height="300" >
+ <img src="imgs/topologies/rep_db_serpentine.png" height="300" >
 </p>
 
 | Parameter |  Default Value |   Usage      |
