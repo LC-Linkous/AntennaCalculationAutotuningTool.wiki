@@ -111,18 +111,22 @@ Under construction!
 
 <br><br>
 ## New Project
+
 * [Creating a New Project](Create-New-Project)
 
 <br><br>
 ## Load and Save Projects
+
 * [Loading and Saving Projects](Loading-and-Saving-Projects)
 
 <br><br>
 ## Settings
+
 * [Settings Guide](AntennaCAT-Settings-Guide)
 
 <br><br>
 ## Design, Calculation, Replication
+
 * [Design Guide](AntennaCAT-Design-Guide)
   * [Internal Calculator](Internal-Calculator)
   * [Replication Study](Replication-Studies)
@@ -130,6 +134,7 @@ Under construction!
 
 <br><br>
 ## Import an Existing Script or Project
+
   * [How to Import an Existing Script or Project](Import-and-Load)
 
 <br><br>
@@ -145,6 +150,7 @@ Under construction!
 
 <br><br>
 ## Optimization
+
 * [Optimization Guide](AntennaCAT-Optimization-Guide)
 
 
@@ -167,10 +173,10 @@ Under construction!
 ---
 <br><br>
 
+* [Main Documentation Page](Documentation)
 * [Getting Started Guide](Getting-Started-Guide)
-* []
 * [Visual Studio Code Guide](Visual-Studio-Code-Guide)
-* [Using AntennaCAT]
+* [Using AntennaCAT](Guides-and-Tutorials#using-antennacat)
   * [Creating a New Project](Create-New-Project)
   * [Loading and Saving Projects](Loading-and-Saving-Projects)
   * [Settings Guide](AntennaCAT-Settings-Guide)
@@ -181,6 +187,8 @@ Under construction!
   * [Simulation Guide](AntennaCAT-Simulation-Guide)
   * [Batch Data Collection Guide](AntennaCAT-Batch-Data-Guide)
   * [Optimization Guide](AntennaCAT-Optimization-Guide)
+* [Working with AntennaCAT Code](AntennaCAT-Project-Organization)
+
 
 
 
