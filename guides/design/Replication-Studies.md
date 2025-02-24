@@ -26,9 +26,13 @@ Replication studies are a core component of AntennaCAT! This page is an overview
 
 
 ## Calculation and Replication
+---
+
+
 Three of the replication studies compliment the internal calculator. 
 
 ### Rectangular Patch
+---
 
 <p align="center">
  <img src="imgs/topologies/rep_rectangular_patch.png" height="300" >
@@ -67,6 +71,8 @@ This design is based on those mentioned : C. A. Balanis, Antenna Theory: Analysi
 <br>
 
 ### Half Wave Dipole
+---
+
 
 <p align="center">
  <img src="imgs/topologies/rep_dipole.png" height="300" >
@@ -95,6 +101,8 @@ This design is based on those mentioned : C. A. Balanis, Antenna Theory: Analysi
 <br>
 
 ### Quarter Wave Monopole
+---
+
 
 <p align="center">
  <img src="imgs/topologies/rep_monopole.png" height="300" >
@@ -125,9 +133,13 @@ This design is based on those mentioned : C. A. Balanis, Antenna Theory: Analysi
 <br>
 
 ## Planar
+---
+
 
 
 ### E
+---
+
 
 <p align="center">
  <img src="imgs/topologies/rep_e.png" height="300" >
@@ -163,6 +175,8 @@ This design is based on those mentioned : C. A. Balanis, Antenna Theory: Analysi
 <br>
 
 ### Slotted Rectangular Patch
+---
+
 
 <p align="center">
  <img src="imgs/topologies/rep_slotted_patch.png" height="300" >
@@ -201,6 +215,8 @@ This design is based on those mentioned : C. A. Balanis, Antenna Theory: Analysi
 <br>
 
 ### Dual Band Serpentine
+---
+
 
 <p align="center">
  <img src="imgs/topologies/rep_db_serpentine.png" height="300" >
@@ -248,6 +264,8 @@ This design is based on those mentioned : C. A. Balanis, Antenna Theory: Analysi
 <br>
 
 ### Planar Bowtie
+---
+
 
 <p align="center">
  <img src="imgs/topologies/rep_planar_bowtie.png" height="300" >
@@ -281,6 +299,8 @@ This design is based on those mentioned : C. A. Balanis, Antenna Theory: Analysi
 
 
 ### Two Arm Square Spiral
+---
+
 
 <p align="center">
  <img src="imgs/topologies/rep_two_arm_square_spiral.png" height="300" >
@@ -316,7 +336,12 @@ This design is based on those mentioned : C. A. Balanis, Antenna Theory: Analysi
 
 
 ## Loops and Coils
+---
+
+
 ### Coplanar Keyhole
+---
+
 
 <p align="center">
  <img src="imgs/topologies/rep_coplanar_keyhole.png" height="300" >
@@ -351,6 +376,8 @@ This design is based on those mentioned : C. A. Balanis, Antenna Theory: Analysi
 <br>
 
 ### Circular Loop
+---
+
 
 <p align="center">
  <img src="imgs/topologies/rep_circular_loop.png" height="300" >
@@ -386,6 +413,8 @@ This design is based on those mentioned : C. A. Balanis, Antenna Theory: Analysi
 <br>
 
 ### Square Loop
+---
+
 
 <p align="center">
  <img src="imgs/topologies/rep_square_loop.png" height="300" >
@@ -419,9 +448,13 @@ This design is based on those mentioned : C. A. Balanis, Antenna Theory: Analysi
 <br>
 
 ## Double-sided
+---
+
 
 
 ### Double Sided Bowtie
+---
+
 
 <p align="center">
  <img src="imgs/topologies/rep_double_sided_bowtie.png" height="300" >
