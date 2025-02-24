@@ -52,6 +52,15 @@ Three of the replication studies compliment the internal calculator.
 | Strip Width       |  3.06 mm      | If microstrip, width of feed strip     |
 
 
+
+
+<p align="center">
+ <img src="imgs/design_and_preview/preview_rectangular_patch.png" height="400" >
+</p>
+
+
+
+
 **Publication Reference:**
 This design is based on those mentioned : C. A. Balanis, Antenna Theory: Analysis and Design. Hoboken, NJ: Wiley, 2016. 
 
@@ -69,6 +78,16 @@ This design is based on those mentioned : C. A. Balanis, Antenna Theory: Analysi
 | Total Length       |  60 mm   |  Total length of the dipole    |
 | Wire Radius        |  1 mm    |  Radius of the wire    |
 | Feed Gap           |  5 mm    |  The space between the two halves of the dipole    |
+
+
+
+
+<p align="center">
+ <img src="imgs/design_and_preview/preview_half_wave_dipole.png" height="400" >
+</p>
+
+
+
 
 **Publication Reference:**
 This design is based on those mentioned : C. A. Balanis, Antenna Theory: Analysis and Design. Hoboken, NJ: Wiley, 2016. 
@@ -88,6 +107,15 @@ This design is based on those mentioned : C. A. Balanis, Antenna Theory: Analysi
 | Wire Radius         |  .15 mm    |  The radius of the wire  |
 | Ground plane Radius |  75 mm     |  The radius of the ground plane. Conductive material only, no substrate    |
 | Feed Gap            |  1.5 mm    |  The space between the wire and the ground plane    |
+
+
+
+
+<p align="center">
+ <img src="imgs/design_and_preview/preview_quarter_wave_monopole.png" height="400" >
+</p>
+
+
 
 
 
@@ -119,6 +147,15 @@ This design is based on those mentioned : C. A. Balanis, Antenna Theory: Analysi
 | Ws                        |  5 mm      | distance var     |
 
 
+
+
+<p align="center">
+ <img src="imgs/design_and_preview/preview_e.png" height="400" >
+</p>
+
+
+
+
 **Publication Reference:**
 1. A. Z. Hood and E. Topsakal, "Particle swarm optimization for dual-band implantable antennas," 2007 IEEE Antennas and Propagation Society International Symposium, Honolulu, HI, USA, 2007, pp. 3209-3212, doi: 10.1109/APS.2007.4396219.
 2. N. Jin and Y. Rahmat-Samii, "Parallel particle swarm optimization and finite- difference time-domain (PSO/FDTD) algorithm for multiband and wide-band patch antenna designs," in IEEE Transactions on Antennas and Propagation, vol. 53, no. 11, pp. 3459-3468, Nov. 2005, doi: 10.1109/TAP.2005.858842.
@@ -148,6 +185,15 @@ This design is based on those mentioned : C. A. Balanis, Antenna Theory: Analysi
 | Lh                 |  54.1 mm    | distance var     |
 | Pr                 |  -5.21 mm   | distance var     |
 | Wu                 |  7.04 mm    | distance var     |
+
+
+
+<p align="center">
+ <img src="imgs/design_and_preview/preview_slotted_rectangular_patch.png" height="400" >
+</p>
+
+
+
 
 **Publication Reference:**
 1. A. Aldhafeeri and Y. Rahmat-Samii, "Brain Storm Optimization for Electromagnetic Applications: Continuous and Discrete," in IEEE Transactions on Antennas and Propagation, vol. 67, no. 4, pp. 2710-2722, April 2019, doi: 10.1109/TAP.2019.2894318.
@@ -187,6 +233,15 @@ This design is based on those mentioned : C. A. Balanis, Antenna Theory: Analysi
 | Lc                 |  09.6 mm   | distance var   |
 
 
+
+<p align="center">
+ <img src="imgs/design_and_preview/preview_serpentine.png" height="400" >
+</p>
+
+
+
+
+
 **Publication Reference:**
 1. T. Karacolak, A. Z. Hood and E. Topsakal, "Design of a Dual-Band Implantable Antenna and Development of Skin Mimicking Gels for Continuous Glucose Monitoring," in IEEE Transactions on Microwave Theory and Techniques, vol. 56, no. 4, pp. 1001-1008, April 2008, doi: 10.1109/TMTT.2008.919373.
 
@@ -210,6 +265,15 @@ This design is based on the equations from: C. A. Balanis, Antenna Theory: Analy
 | Gap Distance       |  2.582 mm  | Gap between the two halves of bowtie     |
 | Width              |  46.875 mm | Width of one half of conductor (one triangle)     |
 | Length             |  31.25 mm  | Length of one half conductor (one triangle)     |
+
+
+
+
+<p align="center">
+ <img src="imgs/design_and_preview/preview_planar_bowtie.png" height="400" >
+</p>
+
+
 
 
 **Publication Reference:**
@@ -236,6 +300,15 @@ This design is based on those mentioned : C. A. Balanis, Antenna Theory: Analysi
 | Feed X             |  0 mm      |  offset from origin    |
 | Feed Y             |  0 mm      |  offset from origin    |
 
+
+
+<p align="center">
+ <img src="imgs/design_and_preview/preview_two_arm_square_spiral.png" height="400" >
+</p>
+
+
+
+
 **Publication Reference:**
 [1] This initial design is based off of the simple version of the spiral at https://www.mathworks.com/help/antenna/ref/spiralrectangular.html . Other replicated spirals use more parameters, including the number of turns. 
 
@@ -260,6 +333,15 @@ This design is based on those mentioned : C. A. Balanis, Antenna Theory: Analysi
 | Inner Radius       |  2.1 mm    | Radius of the outside of the inner part of the keyhole antenna     |
 | Feed Width         |  4 mm     | Width of the feed strip for both the inner and outer parts     |
 | Feed Length        |  29.0 mm    | Length of the inset of the inner conductor     |
+
+
+
+<p align="center">
+ <img src="imgs/design_and_preview/preview_coplanar_keyhole.png" height="400" >
+</p>
+
+
+
 
 
 **Publication Reference:**
@@ -288,6 +370,15 @@ This design is based on those mentioned : C. A. Balanis, Antenna Theory: Analysi
 | Feed Width         |  3 mm      | Width of the feed line|
 
 
+
+
+<p align="center">
+ <img src="imgs/design_and_preview/preview_circular_loop.png" height="400" >
+</p>
+
+
+
+
 **Publication Reference:**
 This design is based on those mentioned : C. A. Balanis, Antenna Theory: Analysis and Design. Hoboken, NJ: Wiley, 2016. 
 
@@ -312,6 +403,15 @@ This design is based on those mentioned : C. A. Balanis, Antenna Theory: Analysi
 | Width              |  15 mm     | Primary width of conductor     |
 | Feed Width         |  3 mm      | Width of the feed strip of the loop     |
 | Gap Distance       |  1.5 mm    | Distance of the gap of the feed     |
+
+
+
+<p align="center">
+ <img src="imgs/design_and_preview/preview_square_loop.png" height="400" >
+</p>
+
+
+
 
 **Publication Reference:**
 This design is based on those mentioned : C. A. Balanis, Antenna Theory: Analysis and Design. Hoboken, NJ: Wiley, 2016. 
@@ -347,6 +447,15 @@ This design is based on those mentioned : C. A. Balanis, Antenna Theory: Analysi
 | L5                 |  3.2 mm    | distance var     |
 | L6                 |  12 mm   | distance var     |
 | L7                 |  0.8 mm    | distance var     |
+
+
+
+<p align="center">
+ <img src="imgs/design_and_preview/preview_double_sided_bowtie.png" height="400" >
+</p>
+
+
+
 
 
 **Publication Reference:**
