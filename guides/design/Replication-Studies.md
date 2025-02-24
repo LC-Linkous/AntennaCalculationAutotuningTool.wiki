@@ -202,9 +202,12 @@ This design is based on those mentioned : C. A. Balanis, Antenna Theory: Analysi
 
 
 
+
+
 <p align="center">
- <img src="imgs/design_and_preview/preview_slotted_rectangular_patch.png" height="400" >
+<img src="imgs/design_and_preview/preivew_slotted_rectangular_patch.png" height="400" >
 </p>
+
 
 
 
