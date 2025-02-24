@@ -1,6 +1,8 @@
 
 This is the main landing page for the AntennaCAT guides and tutorial collection. Refer to the Table of Contents below for current topics and reference materials.
 
+For Documentation, see the main [Documentation](Documentation) page. This is an archive of grouped tutorials and references, not the primary documentation. 
+
 
 **Table of Contents**
 * [Release Version Notes](Guides-and-Tutorials#release-version-notes)
@@ -15,6 +17,7 @@ This is the main landing page for the AntennaCAT guides and tutorial collection.
   * [Simulation Settings](Guides-and-Tutorials#simulation-settings)
   * [Batch Data Collection](Guides-and-Tutorials#batch-data-collection)
   * [Optimization](Guides-and-Tutorials#optimization)
+* [Working with AntennaCAT Code](Guides-and-Tutorials#working-with-antennacat-code)
 * [Video Tutorials](Guides-and-Tutorials#video-tutorials)
 * [Other References](Guides-and-Tutorials#other-references)
 
@@ -55,6 +58,11 @@ You are welcome to experiment, or add your own functionality to AntennaCAT, but 
 # Getting Started
 
 Full instructions on how to [Download and Run AntennaCAT](Getting-Started-Guide#downloading-and-running-antennacat) are on the [Getting Started Guide](Getting-Started-Guide).
+
+* [Main Documentation Page](Documentation)
+* [Getting Started Guide](Getting-Started-Guide)
+* [Visual Studio Code Guide](Visual-Studio-Code-Guide)
+
 
 For more specific guides and tutorials, refer to subsections on this page.
 
@@ -109,6 +117,8 @@ It is recommended to run AntennaCAT in a virtual environment, but it is not a re
 Under construction!
 
 
+
+
 <br><br>
 ## New Project
 
@@ -155,6 +165,10 @@ Under construction!
 
 
 
+# Working with AntennaCAT Code
+
+* [Working with AntennaCAT Code](AntennaCAT-Project-Organization)
+
 <br><br><br>
 # Video Tutorials
 ---
@@ -166,28 +180,6 @@ Under construction!
 Under construction!
 
 <br><br>
-
-
-<br><br>
-# List of All Guides and Tutorials
----
-<br><br>
-
-* [Main Documentation Page](Documentation)
-* [Getting Started Guide](Getting-Started-Guide)
-* [Visual Studio Code Guide](Visual-Studio-Code-Guide)
-* [Using AntennaCAT](Guides-and-Tutorials#using-antennacat)
-  * [Creating a New Project](Create-New-Project)
-  * [Loading and Saving Projects](Loading-and-Saving-Projects)
-  * [Settings Guide](AntennaCAT-Settings-Guide)
-  * [Design Guide](AntennaCAT-Design-Guide)
-    * [Internal Calculator](Internal-Calculator)
-    * [Replication Study](Replication-Studies)
-    * [How to Import an Existing Script or Project](Import-and-Load)
-  * [Simulation Guide](AntennaCAT-Simulation-Guide)
-  * [Batch Data Collection Guide](AntennaCAT-Batch-Data-Guide)
-  * [Optimization Guide](AntennaCAT-Optimization-Guide)
-* [Working with AntennaCAT Code](AntennaCAT-Project-Organization)
 
 
 
