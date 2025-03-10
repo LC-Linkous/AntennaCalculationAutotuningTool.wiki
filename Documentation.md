@@ -62,7 +62,7 @@ Table 2: A Summary of Features from Major Code Releases
 |  2024.0 | Features from 2022, 2023| <ul><li>Ansys HFSS integration</li><li>Design: Calculator and a subset of the replication studies</li><li>Simulation: Full HFSS integration</li><li>Batch: Full batch data collection</li><li>Optimizer: Full optimizer integration, does NOT include the hyperparameter prediction "help me choose"</li><li> NOTE: for V2024.0 there is limited save/open file compatibility and limited "help me choose" optimizer ML integration because we're doing several quick roll outs. It would take longer to remove features from the current versions of these to make them compatible with old AntennaCAT versions than to do the actual staggered-update roll outs. </li> |
 |  2024.1 |  Features from 2023   |  <ul> <li>Primarily UI cleanup, debug print statement removal, addressing some interface bugs with different Windows systems</li>  |
 |  2024.2 | --   |   <ul> <li>Added another [Chicken Swarm Optimizer](https://github.com/LC-Linkous/chicken_swarm_python/tree/improved_chicken_swarm). Preparation for fully implemented save utility. Major documentation updates. </li> commit SHA: 7af4d75067222009228fd677d57672d6a9ca1a28 |  <li> </li>       |  
-|  2025.0 |      |           |
+|  2025.0 | All core AntennaCAT features released (HFSS only)    |<ul> <li> The 12 topology replication set. </li><li>  All optimizers integrated fully with the GUI.  </li><li> UI fixes, some cosmetic elements, backend error checking (the not-fun alpha testing bugs getting squashed). </li><li>commit SHA: fc73cdbb409d9ea20858331a6bc67eb92d888a22</li> </ul> |  <li> </li>       |  
 |  2025.1 |      |           | 
 |  2025.2 |      |           |
 
