@@ -1,12 +1,12 @@
 Welcome to the AntennaCAT wiki!
 <br>
-Current AntennaCAT Version: [2024.0](https://github.com/LC-Linkous/AntennaCalculationAutotuningTool)
+Current AntennaCAT Version: [2025.0](https://github.com/LC-Linkous/AntennaCalculationAutotuningTool)
 
 
 # What's New?
 --- 
 
-AntennaCAT v 2024.0 is live!
+AntennaCAT v 2025.0 is live!
 
 The Wiki updates are currently in progress, with more guides and tutorials released daily.
 
@@ -45,7 +45,7 @@ This documentation includes the basics for downloading and getting started with 
 # Code Releases
 ---
 
-AntennaCAT has appeared in several publications during its development, however it was not publicly available until V2024.0.
+AntennaCAT has appeared in several publications during its development, however it was not publicly available until V2025.0.
 Some features have been replaced, or removed, during the development process. Information regarding early development publications and code releases are included in the [Documentation page Past Releases section](Documentation#past-releases)
 
 # System Compatibility 
